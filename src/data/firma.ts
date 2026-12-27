@@ -9,8 +9,18 @@ export const FIRMA = {
   telefonoHref: 'tel:+573218398730',
   whatsapp: 'https://wa.me/573218398730',
   instagram: 'https://www.instagram.com/bg_abogadoss/',
+  facebook: 'https://www.facebook.com/share/1HWj4QGYQw/',
   tiktok: 'https://www.tiktok.com/@bonillagonzalez8',
 } as const;
+
+/**
+ * Envío del formulario por correo (Cloudflare Pages + Resend, functions/api/contacto.ts).
+ * APAGADO hasta tener acceso al dominio de la firma para verificar un remitente:
+ * mientras tanto el formulario abre WhatsApp con el mensaje ya escrito y no se
+ * envía ningún dato al servidor. Para encenderlo: ponga true, configure
+ * RESEND_API_KEY y CONTACT_FROM_EMAIL y enlace la política de datos junto a la autorización.
+ */
+export const ENVIO_POR_CORREO: boolean = false;
 
 /** Enlace de WhatsApp con el mensaje ya escrito. */
 export function whatsappLink(texto: string): string {

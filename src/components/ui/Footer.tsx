@@ -27,6 +27,14 @@ export default function Footer() {
               Instagram
             </a>
             <a
+              href={FIRMA.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-papel/70 transition-colors hover:text-dorado"
+            >
+              Facebook
+            </a>
+            <a
               href={FIRMA.tiktok}
               target="_blank"
               rel="noopener noreferrer"
