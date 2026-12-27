@@ -8,6 +8,10 @@ import { EQUIPO } from '../data/equipo';
 import { FIRMA, PARA_QUIEN, PROCESO, RESPALDO } from '../data/firma';
 import { SITE } from './seo';
 import { areaPath, membresiaPath } from './routes';
+import { AREA_SEO, AVISO_LEGAL } from '../data/areasSeo';
+import { SITUACIONES } from '../data/situaciones';
+import { situacionPath } from './routes';
+import { ARTICULOS, BLOG_PATH, articuloPath, textoPlano } from './blog';
 
 export function llmsTxt(): string {
   const lineas = [
@@ -20,6 +24,10 @@ export function llmsTxt(): string {
     '',
     '## Áreas de práctica',
     ...AREAS.map((area) => `- [${area.nombre}](${SITE}${areaPath(area.slug)}): ${area.resumen} Asuntos: ${area.asuntos.join('; ').toLowerCase()}.`),
+    '',
+    '## Situaciones frecuentes',
+    ...SITUACIONES.map((s) => `- [${s.titulo}](${SITE}${situacionPath(s.slug)}): ${s.intro}`),
+    ...(ARTICULOS.length > 0 ? ['', '## Blog', ...ARTICULOS.map((a) => `- [${a.titulo}](${SITE}${articuloPath(a.slug)}): ${a.resumen}`)] : []),
     '',
     '## Membresías BG',
     'Valores mensuales publicados por la firma. No son niveles de protección: cada una responde a un destinatario distinto.',
@@ -41,6 +49,7 @@ export function llmsTxt(): string {
     `- [Membresías](${SITE}/membresias)`,
     `- [La firma](${SITE}/firma)`,
     `- [Equipo](${SITE}/equipo)`,
+    ...(ARTICULOS.length > 0 ? [`- [Blog](${SITE}${BLOG_PATH})`] : []),
     `- [Contacto](${SITE}/contacto)`,
     '',
   ];
@@ -82,6 +91,17 @@ export function llmsFullTxt(): string {
         ...area.asuntos.map((asunto) => `- ${asunto}`),
       ];
     }),
+    '',
+    '## Preguntas frecuentes por área',
+    ...AREAS.flatMap((area) => (AREA_SEO[area.slug] ? ['', `### ${area.nombre}`, ...AREA_SEO[area.slug].preguntas.map((q) => `- ${q.pregunta} ${q.respuesta}`)] : [])),
+    '',
+    '## Situaciones frecuentes',
+    ...SITUACIONES.flatMap((s) => ['', `### ${s.titulo}`, `${SITE}${situacionPath(s.slug)}`, s.intro, 'Qué conviene hacer: ' + s.pasos.join(' '), ...s.preguntas.map((q) => `- ${q.pregunta} ${q.respuesta}`)]),
+    ...(ARTICULOS.length > 0
+      ? ['', '## Blog', ...ARTICULOS.flatMap((a) => ['', `### ${a.titulo}`, `${SITE}${articuloPath(a.slug)}`, textoPlano(a.lead), ...a.secciones.map((s) => `- ${s.titulo}`), ...a.preguntas.map((q) => `- ${q.pregunta} ${textoPlano(q.respuesta)}`)])]
+      : []),
+    '',
+    AVISO_LEGAL,
     '',
     '## Membresías BG',
     'Planes mensuales para consultar con un abogado antes de decidir. Los valores son los que publica la firma, en pesos colombianos. Cada membresía responde a un destinatario distinto.',

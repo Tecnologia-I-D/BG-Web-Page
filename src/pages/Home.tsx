@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import Hero from '../components/ui/Hero';
 import SectionHeading from '../components/ui/SectionHeading';
 import AreaCard from '../components/ui/AreaCard';
@@ -14,7 +13,10 @@ import { AREAS } from '../data/areas';
 import { MEMBRESIAS } from '../data/membresias';
 import { EQUIPO } from '../data/equipo';
 import { PROCESO } from '../data/firma';
+import { SITUACIONES } from '../data/situaciones';
+import { SITUACIONES_PATH, situacionPath } from '../lib/routes';
 import { useReveal } from '../hooks/useReveal';
+import { ARTICULOS, BLOG_PATH, articuloPath } from '../lib/blog';
 
 export default function Home() {
   const areas = useReveal<HTMLDivElement>(0.08);
@@ -47,6 +49,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Situaciones: la persona encuentra su caso y pasa al área que lo atiende */}
+      <section className="relative bg-papel py-24">
+        <div className="mx-auto max-w-6xl px-6">
+          <SectionHeading kicker="Situaciones frecuentes" title="¿Qué le está pasando?" subtitle="Encuentre su caso y vea qué conviene hacer primero." />
+          <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {SITUACIONES.slice(0, 6).map((situacion) => (
+              <li key={situacion.slug}>
+                <Link to={situacionPath(situacion.slug)} className="tarjeta-viva group flex h-full flex-col rounded-2xl border border-noche/10 bg-arena/60 p-6 shadow-sm">
+                  <span className="block h-1 w-10 rounded-full bg-dorado transition-all duration-300 group-hover:w-16 motion-reduce:transition-none" aria-hidden="true" />
+                  <span className="mt-4 font-serif text-lg font-semibold leading-snug">{situacion.titulo}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-10 text-center">
+            <Boton to={SITUACIONES_PATH} variante="oscuro">
+              Ver todas las situaciones
+            </Boton>
+          </div>
+        </div>
+      </section>
+
       {/* Membresías: Corporativo, Familiar destacada al centro y Personal */}
       <section className="relative overflow-hidden bg-noche py-28">
         <Grabado id="brujula" className="pointer-events-none absolute -right-24 -top-16 hidden h-96 w-96 text-dorado/10 lg:block" />
@@ -65,10 +89,10 @@ export default function Home() {
           <p className="mx-auto mt-16 max-w-2xl text-center text-sm text-papel/70">
             Los valores son mensuales. Las tres membresías no son niveles de protección: cada una responde a un
             destinatario distinto.{' '}
-            <Link to="/membresias" className="group inline-flex items-center gap-1 font-bold text-dorado">
-              Cómo funcionan
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            <Link to="/membresias" className="font-bold text-dorado underline decoration-dorado/50 decoration-2 underline-offset-4 transition-colors hover:decoration-dorado">
+              Vea cómo funcionan
             </Link>
+            .
           </p>
         </div>
       </section>
@@ -99,9 +123,8 @@ export default function Home() {
                 Bonilla González Abogados tiene presencia en Bogotá y Neiva y atiende asuntos en toda Colombia. Cada
                 caso lo llevan los socios, de principio a fin.
               </p>
-              <Link to="/firma" className="group mt-6 inline-flex items-center gap-1.5 font-bold text-bronce">
+              <Link to="/firma" className="trazo mt-6 inline-block font-bold text-bronce">
                 Conocer la firma
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </Link>
             </div>
           </div>
@@ -131,6 +154,33 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Blog: los tres artículos más recientes (solo cuando hay publicados) */}
+      {ARTICULOS.length > 0 && (
+        <section className="relative bg-papel py-24">
+          <div className="mx-auto max-w-6xl px-6">
+            <SectionHeading kicker="Blog" title="Para decidir informado." subtitle="Las dudas que más recibimos, explicadas sin rodeos." />
+            <ul className="grid gap-6 md:grid-cols-3">
+              {ARTICULOS.slice(0, 3).map((articulo) => (
+                <li key={articulo.slug}>
+                  <Link to={articuloPath(articulo.slug)} className="tarjeta-viva group flex h-full flex-col rounded-2xl border border-noche/10 bg-arena/60 p-7 shadow-sm">
+                    <span className="text-xs font-bold uppercase tracking-[0.3em] text-bronce">{articulo.etiqueta}</span>
+                    <span className="mt-3 font-serif text-xl font-semibold leading-snug">{articulo.titulo}</span>
+                    <span className="mt-auto pt-6">
+                      <span className="trazo inline-block text-sm font-bold text-bronce">Leer el artículo</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-10 text-center">
+              <Boton to={BLOG_PATH} variante="oscuro">
+                Ver el blog
+              </Boton>
+            </div>
+          </div>
+        </section>
+      )}
 
       <Clientes />
       <CTABanner />

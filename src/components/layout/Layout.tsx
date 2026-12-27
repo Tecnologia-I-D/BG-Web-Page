@@ -3,6 +3,7 @@ import { Outlet } from 'react-router-dom';
 import Navbar from '../ui/Navbar';
 import Footer from '../ui/Footer';
 import WhatsAppButton from '../ui/WhatsAppButton';
+import Privacidad from '../privacidad/Privacidad';
 import ScrollManager from './ScrollManager';
 import RouteSeo from '../seo/RouteSeo';
 import { SchemaFirma } from '../seo/Schema';
@@ -27,6 +28,7 @@ export default function Layout() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <Privacidad />
     </div>
   );
 }

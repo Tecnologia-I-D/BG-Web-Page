@@ -9,7 +9,10 @@
     "build": "tsc --noEmit && tsc -p functions/tsconfig.json --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
-    "audit:prod": "npm audit --omit=dev --audit-level=high"
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "blog:revisar": "node scripts/blog.mjs revisar",
+    "blog:cola": "node scripts/blog.mjs cola",
+    "blog:publicar": "node scripts/blog.mjs publicar"
   },
   "dependencies": {
     "lucide-react": "^1.0.0",

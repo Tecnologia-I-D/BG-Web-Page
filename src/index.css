@@ -158,6 +158,28 @@ h1, h2, h3 {
   box-shadow: 0 0 0 2px var(--color-dorado), 0 36px 70px -24px rgb(0 0 0 / 0.75), 0 0 80px -8px rgb(194 160 99 / 0.6);
 }
 
+/*
+ * Trazo: el filete de la marca bajo un enlace de texto. Hace el papel que en otros
+ * sitios hace una flecha: arranca corto y se completa al pasar el cursor por el
+ * enlace o por la tarjeta que lo contiene (`group`). El sitio no usa flechas.
+ */
+.trazo {
+  padding-bottom: 0.45rem;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 1.75rem 2px;
+  transition: background-size 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.trazo.centro {
+  background-position: 50% 100%;
+}
+.trazo:hover,
+a:focus-visible .trazo,
+.group:hover .trazo {
+  background-size: 100% 2px;
+}
+
 /* Luz dorada que sigue al cursor dentro de la tarjeta (posición en --mx / --my, ver lib/luz.ts). */
 .luz::before {
   content: "";
@@ -213,7 +235,8 @@ h1, h2, h3 {
   .grabado-anim * {
     animation: none !important;
   }
-  .tarjeta-viva {
+  .tarjeta-viva,
+  .trazo {
     transition: none;
   }
   .tarjeta-viva:hover,

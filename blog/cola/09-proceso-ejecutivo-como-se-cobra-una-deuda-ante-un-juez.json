@@ -1,0 +1,127 @@
+{
+  "slug": "proceso-ejecutivo-como-se-cobra-una-deuda-ante-un-juez",
+  "titulo": "Proceso ejecutivo: cómo se cobra una deuda ante un juez",
+  "metaTitle": "Proceso ejecutivo: cómo se cobra una deuda",
+  "descripcion": "Qué es un proceso ejecutivo en Colombia, qué documentos sirven como título ejecutivo, cómo funcionan los embargos y qué puede hacer quien es demandado.",
+  "resumen": "Con un título ejecutivo no hay que probar la deuda: se pide al juez que ordene pagarla. Cómo funciona, qué se embarga y cómo se defiende el deudor.",
+  "etiqueta": "Civil",
+  "area": "civil",
+  "lead": "Cuando alguien le debe dinero y la deuda consta en un documento que la ley reconoce, usted no tiene que demostrarle al juez que la deuda existe. Le pide que ordene pagarla. A eso se le llama proceso ejecutivo, y es la vía más directa para cobrar. Todo depende de tener el documento correcto.",
+  "secciones": [
+    {
+      "id": "titulo-ejecutivo",
+      "titulo": "Todo empieza con un título ejecutivo",
+      "bloques": [
+        "El título ejecutivo es un documento que proviene del deudor, o de una decisión judicial, y que contiene una obligación clara, expresa y exigible. Clara, porque se entiende sin interpretaciones. Expresa, porque está escrita. Exigible, porque ya venció el plazo o se cumplió la condición.",
+        "Los títulos más frecuentes son:",
+        {
+          "lista": [
+            "Pagarés, letras de cambio y cheques.",
+            "Facturas que cumplen los requisitos de un título valor.",
+            "Contratos en los que consta una suma de dinero a cargo de una parte, como los cánones de un arrendamiento.",
+            "Actas de conciliación.",
+            "Sentencias y otras decisiones judiciales que ordenan pagar.",
+            "Certificaciones de cuotas de administración en la propiedad horizontal."
+          ]
+        },
+        "Si usted tiene una deuda a su favor pero no tiene un documento así, el camino es otro: un proceso en el que primero debe probar que la deuda existe, o un proceso monitorio cuando la suma es pequeña y nació de un contrato."
+      ]
+    },
+    {
+      "id": "como-avanza",
+      "titulo": "Cómo avanza el proceso",
+      "bloques": [
+        {
+          "lista": [
+            "**Demanda:** el acreedor presenta el título y pide que se ordene el pago del capital y de los intereses.",
+            "**Mandamiento de pago:** si el título cumple los requisitos, el juez ordena al deudor pagar en un plazo corto.",
+            "**Notificación:** el deudor recibe la orden y puede pagar, guardar silencio o defenderse.",
+            "**Excepciones:** son las defensas del deudor. Si las propone, hay una audiencia y el juez decide.",
+            "**Orden de seguir adelante:** si el deudor no se defiende o sus defensas no prosperan, el proceso continúa hasta el pago.",
+            "**Liquidación del crédito y remate:** se calcula lo debido y, si no hay pago, se rematan los bienes embargados."
+          ]
+        },
+        "El proceso puede terminar en cualquier momento por pago o por un acuerdo entre las partes."
+      ]
+    },
+    {
+      "id": "medidas-cautelares",
+      "titulo": "Los embargos: la parte que más importa",
+      "bloques": [
+        "Un mandamiento de pago contra alguien que no tiene bienes a su nombre es un papel. Por eso, lo que define si un cobro es viable son las medidas cautelares.",
+        "En el proceso ejecutivo el acreedor puede pedir el embargo y el secuestro de los bienes del deudor desde la presentación de la demanda, antes de que el deudor sea notificado. Se pueden embargar, entre otros:",
+        {
+          "lista": [
+            "Cuentas bancarias y otros productos financieros.",
+            "Inmuebles y vehículos.",
+            "Una parte del salario.",
+            "Acciones, cuotas sociales y establecimientos de comercio.",
+            "Dineros que terceros le deban al deudor."
+          ]
+        },
+        "Hay bienes que no se pueden embargar, o que solo se pueden embargar en parte. La ley protege, por ejemplo, el salario mínimo, una porción del salario que lo excede y los bienes afectados a vivienda familiar o constituidos como patrimonio de familia.",
+        "Antes de demandar conviene saber qué tiene el deudor. Una buena investigación de bienes ahorra un proceso inútil."
+      ]
+    },
+    {
+      "id": "si-es-el-demandado",
+      "titulo": "Si usted es el demandado",
+      "bloques": [
+        "Recibir un mandamiento de pago no significa que todo esté perdido ni que deba pagar lo que dice la demanda sin revisarlo. El deudor tiene un término corto para pagar y otro para defenderse. Dejarlos pasar es el peor error.",
+        "Entre las defensas más frecuentes están:",
+        {
+          "lista": [
+            "El pago total o parcial que el acreedor no descontó.",
+            "La prescripción: la acción para cobrar tiene un término y, si venció, el deudor puede alegarlo.",
+            "Los defectos del título: que no sea claro, expreso o exigible, o que le falten requisitos.",
+            "El cobro de intereses por encima del límite legal.",
+            "Que el título se haya llenado en contra de las instrucciones dadas, cuando se firmó en blanco."
+          ]
+        },
+        "El juez no aplica la prescripción por su cuenta. Si el deudor no la alega a tiempo, la pierde. También es posible negociar: un acuerdo de pago presentado al juez puede suspender o terminar el proceso y levantar los embargos."
+      ]
+    },
+    {
+      "id": "antes-de-demandar",
+      "titulo": "Antes de demandar",
+      "bloques": [
+        {
+          "lista": [
+            "Revise el título: que esté completo, firmado y vencido.",
+            "Verifique que no haya pasado el término para cobrar. Cada tipo de título tiene el suyo.",
+            "Calcule los intereses con la tasa pactada, sin superar el máximo legal.",
+            "Averigüe qué bienes tiene el deudor.",
+            "Envíe un requerimiento escrito. No siempre es obligatorio, pero muchas deudas se pagan en ese punto."
+          ]
+        },
+        "Si todavía no tiene claro cuál es su camino, puede leer [qué hacer cuando le deben dinero](/situaciones/me-deben-dinero). El área de [derecho civil](/areas/civil) de la firma adelanta cobros y defiende a quienes son demandados. Puede [escribirnos](/contacto) con el documento de la deuda a la mano."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Puedo cobrar una deuda que no está por escrito?",
+      "respuesta": "Sí, pero no por un proceso ejecutivo. Sin título ejecutivo hay que acudir a un proceso en el que se pruebe la deuda con otros medios, como mensajes, transferencias o testigos."
+    },
+    {
+      "pregunta": "¿Un chat o un correo sirven como título ejecutivo?",
+      "respuesta": "Por regla general sirven como prueba de la deuda, no como título ejecutivo. Para que lo fueran tendrían que contener una obligación clara, expresa y exigible que provenga del deudor."
+    },
+    {
+      "pregunta": "¿Me pueden embargar antes de notificarme la demanda?",
+      "respuesta": "Sí. En el proceso ejecutivo las medidas cautelares pueden decretarse y practicarse antes de que el deudor sea notificado."
+    },
+    {
+      "pregunta": "¿Me pueden embargar todo el salario?",
+      "respuesta": "No. El salario mínimo es inembargable por deudas ordinarias y, de lo que lo excede, solo puede embargarse una parte. Las reglas son distintas para alimentos y cooperativas."
+    },
+    {
+      "pregunta": "¿Las deudas prescriben?",
+      "respuesta": "Sí. La acción para cobrar tiene un término que depende del tipo de título. El deudor debe alegar la prescripción dentro del proceso, porque el juez no la declara por su cuenta."
+    },
+    {
+      "pregunta": "¿Cuánto tarda un proceso ejecutivo?",
+      "respuesta": "Depende del juzgado, de si el deudor se defiende y de si hay bienes para embargar. No es posible prometer un tiempo."
+    }
+  ]
+}

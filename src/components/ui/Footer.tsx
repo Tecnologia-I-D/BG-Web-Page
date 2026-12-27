@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
 import Logo from './Logo';
 import RedIcon, { type Red } from './RedIcon';
-import { CONTACTO_ROUTE, FIRMA, NAV } from '../../data/firma';
+import { CONTACTO_ROUTE, FIRMA, LEGAL_FIRMA, NAV, SEDES } from '../../data/firma';
+import { CENTRO, POLITICA_PATH } from '../../data/legal';
+import { privacidad } from '../../lib/privacidad';
+import { ARTICULOS, BLOG_PATH } from '../../lib/blog';
 
 const REDES: { red: Red; nombre: string; href: string }[] = [
   { red: 'instagram', nombre: 'Instagram', href: FIRMA.instagram },
@@ -11,7 +14,7 @@ const REDES: { red: Red; nombre: string; href: string }[] = [
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const links = [...NAV, CONTACTO_ROUTE];
+  const links = [...NAV, { to: '/situaciones', label: 'Situaciones' }, ...(ARTICULOS.length > 0 ? [{ to: BLOG_PATH, label: 'Blog' }] : []), CONTACTO_ROUTE];
 
   return (
     <footer className="relative bg-noche py-14 text-papel">
@@ -65,7 +68,12 @@ export default function Footer() {
                 {FIRMA.telefono}
               </a>
             </li>
-            <li>{FIRMA.ciudades}, Colombia</li>
+            {SEDES.map((sede) => (
+              <li key={sede.ciudad}>
+                {sede.direccion}, {sede.ciudad}
+              </li>
+            ))}
+            <li>{LEGAL_FIRMA.horario}</li>
           </ul>
         </div>
       </div>
@@ -74,6 +82,14 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-between gap-3 text-sm text-papel/70 sm:flex-row sm:items-center">
           {/* el año sale del build en el HTML prerenderizado: puede diferir del del navegador sin ser un error */}
           <p suppressHydrationWarning>© {year} Bonilla González Abogados</p>
+          <p className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link to={POLITICA_PATH} className="transition-colors hover:text-dorado">
+              Política de datos
+            </Link>
+            <button type="button" onClick={() => privacidad.abrir()} className="transition-colors hover:text-dorado">
+              {CENTRO.titulo}
+            </button>
+          </p>
           <p>
             Sitio desarrollado por{' '}
             <a

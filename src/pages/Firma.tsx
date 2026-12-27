@@ -1,17 +1,16 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import PageHeader from '../components/ui/PageHeader';
 import { Migas } from '../components/seo/Schema';
 import SectionHeading from '../components/ui/SectionHeading';
 import InfoCard from '../components/ui/InfoCard';
 import Icono from '../components/ui/Iconos';
 import CTABanner from '../components/ui/CTABanner';
-import { PARA_QUIEN, PROCESO, RESPALDO } from '../data/firma';
+import { LEGAL_FIRMA, PARA_QUIEN, PROCESO, RESPALDO, SEDES } from '../data/firma';
 import { useReveal } from '../hooks/useReveal';
 
 const PRESENCIA = [
-  { lugar: 'Bogotá', texto: 'Atención presencial.' },
-  { lugar: 'Neiva', texto: 'Atención presencial.' },
+  ...SEDES.map((sede) => ({ lugar: sede.ciudad, texto: `${sede.direccion}. ${LEGAL_FIRMA.horario}.` })),
   { lugar: 'Toda Colombia', texto: 'Atención a distancia, también para colombianos en el exterior.' },
 ];
 
@@ -44,9 +43,8 @@ export default function Firma() {
                 La firma la fundaron Kevin Bonilla y Martín González, abogados de la Universidad de los Andes. Entre
                 los dos cubren seis áreas del derecho y atienden personalmente cada asunto.
               </p>
-              <Link to="/equipo" className="group mt-6 inline-flex items-center gap-1.5 font-bold text-bronce">
+              <Link to="/equipo" className="trazo mt-6 inline-block font-bold text-bronce">
                 Conocer al equipo
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </Link>
             </div>
             <div className="overflow-hidden rounded-3xl shadow-xl ring-1 ring-noche/10">

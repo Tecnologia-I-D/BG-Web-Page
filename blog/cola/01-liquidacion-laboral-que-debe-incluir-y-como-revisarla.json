@@ -1,0 +1,110 @@
+{
+  "slug": "liquidacion-laboral-que-debe-incluir-y-como-revisarla",
+  "titulo": "Liquidación laboral: qué debe incluir y cómo revisarla",
+  "metaTitle": "Liquidación laboral: qué incluye y cómo revisarla",
+  "descripcion": "Qué conceptos debe traer la liquidación de un contrato de trabajo en Colombia, con qué salario se calcula y qué revisar antes de firmar el recibido.",
+  "resumen": "Salarios pendientes, prestaciones, vacaciones y, según el caso, indemnización. Qué debe traer la liquidación y qué revisar antes de firmar.",
+  "etiqueta": "Laboral",
+  "area": "laboral-y-seguridad-social",
+  "lead": "Cuando termina un contrato de trabajo, la empresa debe pagar la liquidación: todo lo que quedó pendiente hasta el último día. Se debe siempre, sin importar quién terminó el contrato ni por qué. Lo que cambia según la causa es si, además, hay una indemnización.",
+  "secciones": [
+    {
+      "id": "que-es",
+      "titulo": "Qué es la liquidación y qué no es",
+      "bloques": [
+        "La liquidación es la cuenta final de la relación laboral. Reúne los pagos que se causaron mientras usted trabajó y que todavía no ha recibido. No es un premio ni una compensación por el despido: es dinero que ya era suyo.",
+        "La indemnización es otra cosa. Aparece cuando el empleador termina el contrato sin una de las causas que la ley permite, y se suma a la liquidación. Por eso una persona que renuncia recibe liquidación, pero no indemnización.",
+        "Conviene tener clara la diferencia, porque es frecuente que una empresa presente como un beneficio lo que en realidad es el pago de la liquidación."
+      ]
+    },
+    {
+      "id": "que-incluye",
+      "titulo": "Qué debe incluir",
+      "bloques": [
+        "Una liquidación completa trae, como mínimo, estos conceptos:",
+        {
+          "lista": [
+            "**Salarios pendientes:** los días trabajados y no pagados, con las horas extras, los recargos y las comisiones que se hayan causado.",
+            "**Cesantías:** la parte proporcional al tiempo trabajado en el año, cuando no se han consignado en el fondo.",
+            "**Intereses sobre las cesantías:** proporcionales al mismo periodo.",
+            "**Prima de servicios:** la parte proporcional al semestre en curso.",
+            "**Vacaciones:** los días causados que usted no disfrutó se pagan en dinero.",
+            "**Indemnización:** solo cuando la terminación fue sin justa causa o en los demás casos que la ley señala."
+          ]
+        },
+        "Además, la empresa debe tener al día los aportes a salud, pensión y riesgos laborales, y entregarle las certificaciones laborales que usted pida."
+      ]
+    },
+    {
+      "id": "con-que-salario",
+      "titulo": "Con qué salario se calcula",
+      "bloques": [
+        "Aquí están la mayoría de los errores. La liquidación no se calcula solo con el sueldo básico. Entra todo lo que usted recibía como retribución por su trabajo: comisiones, horas extras, recargos y bonificaciones habituales, aunque la empresa las llame de otra manera.",
+        "Cuando el salario es variable, se trabaja con un promedio. Y hay pagos que cuentan para unas prestaciones y no para otras, como ocurre con el auxilio de transporte.",
+        "Por eso, si una parte de su pago llegaba por fuera de la nómina o bajo el nombre de un auxilio que no constituía salario, la liquidación puede estar hecha sobre una base menor a la real. Es uno de los puntos que más conviene hacer revisar."
+      ]
+    },
+    {
+      "id": "como-revisarla",
+      "titulo": "Cómo revisarla, paso a paso",
+      "bloques": [
+        "Pida la liquidación por escrito y con el detalle de cada concepto. Con el documento en la mano, verifique:",
+        {
+          "lista": [
+            "Que las fechas de inicio y de terminación del contrato sean las correctas.",
+            "Que el salario base incluya todo lo que usted recibía de forma habitual.",
+            "Que aparezcan los cuatro conceptos básicos: cesantías, intereses, prima y vacaciones.",
+            "Que los días de vacaciones pendientes coincidan con los que usted realmente no tomó.",
+            "Que los descuentos estén autorizados por usted o por la ley.",
+            "Que los aportes a seguridad social estén pagados hasta el último mes."
+          ]
+        },
+        "Reúna también sus desprendibles de pago, el contrato y la carta de terminación. Con esos documentos un abogado puede rehacer las cuentas en una sola consulta."
+      ]
+    },
+    {
+      "id": "antes-de-firmar",
+      "titulo": "Antes de firmar",
+      "bloques": [
+        "Recibir el pago y firmar que lo recibió no le quita el derecho a reclamar si después encuentra un error. Los derechos laborales ciertos no se pierden por firmar un documento.",
+        "Algo distinto es firmar un acuerdo de transacción o una conciliación, en los que usted declara que no queda nada pendiente. Esos documentos sí pueden cerrar la discusión sobre lo que estaba en duda. No los firme el mismo día en que se los presentan: pida una copia, léala con calma y consulte.",
+        "Si la empresa se demora en pagar sin una razón válida, la ley prevé una sanción a su cargo por cada día de retraso. Deje constancia escrita de la fecha en que terminó el contrato y de cada reclamo que haga. Si su caso es un despido, puede ver primero [qué hacer cuando lo despiden](/situaciones/me-despidieron)."
+      ]
+    },
+    {
+      "id": "si-usted-es-empleador",
+      "titulo": "Si usted es el empleador",
+      "bloques": [
+        "Una liquidación bien hecha y pagada a tiempo es la forma más barata de evitar una demanda. Tenga a la mano los soportes de cada pago, liquide sobre el salario real y entregue las certificaciones el mismo día.",
+        "Si existe una diferencia con el trabajador sobre algún concepto, es mejor resolverla con un acuerdo bien redactado que dejarla abierta. El área de [derecho laboral](/areas/laboral-y-seguridad-social) de la firma asesora tanto a trabajadores como a empleadores, nunca a las dos partes en el mismo caso.",
+        "Si quiere que revisemos una liquidación antes de firmarla o antes de pagarla, puede [escribirnos](/contacto) y enviarnos el documento."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Me deben liquidación si yo renuncié?",
+      "respuesta": "Sí. La liquidación se paga siempre que termina un contrato de trabajo, sin importar quién lo terminó. Lo que no hay en una renuncia es indemnización."
+    },
+    {
+      "pregunta": "¿Cuándo me deben pagar la liquidación?",
+      "respuesta": "Al terminar el contrato. Si la empresa se demora sin justificación, la ley prevé una sanción por la mora, y por eso conviene dejar constancia escrita de la fecha de terminación."
+    },
+    {
+      "pregunta": "¿Puedo reclamar después de haber firmado el recibido?",
+      "respuesta": "Sí, cuando lo que reclama es un derecho cierto que se liquidó mal o no se pagó. Es distinto si firmó una transacción o una conciliación sobre un punto que estaba en discusión."
+    },
+    {
+      "pregunta": "¿Qué hago si la empresa no me paga?",
+      "respuesta": "Reclame por escrito y conserve la constancia. Si no hay pago, puede acudir al Ministerio del Trabajo para una conciliación o demandar ante un juez laboral."
+    },
+    {
+      "pregunta": "¿Los reclamos laborales tienen un límite de tiempo?",
+      "respuesta": "Sí. Los derechos laborales prescriben si no se reclaman dentro del término que fija la ley. Consulte pronto para no perder esa oportunidad."
+    },
+    {
+      "pregunta": "¿Me pueden descontar deudas de la liquidación?",
+      "respuesta": "Solo los descuentos que la ley permite o los que usted autorizó por escrito. Un descuento que no cumple esas condiciones se puede reclamar."
+    }
+  ]
+}

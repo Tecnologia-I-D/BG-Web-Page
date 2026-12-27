@@ -1,0 +1,127 @@
+{
+  "slug": "sas-como-constituirla-y-que-poner-en-los-estatutos",
+  "titulo": "SAS: cómo constituirla y qué poner en los estatutos",
+  "metaTitle": "SAS: cómo constituirla y qué poner en los estatutos",
+  "descripcion": "Cómo se constituye una sociedad por acciones simplificada en Colombia, qué exige la ley en el documento de constitución y qué cláusulas conviene pensar bien.",
+  "resumen": "La SAS se crea con un documento privado inscrito en la Cámara de Comercio. Qué exige la ley y qué cláusulas evitan problemas entre socios.",
+  "etiqueta": "Comercial",
+  "area": "comercial",
+  "lead": "La sociedad por acciones simplificada es la forma más usada para crear empresa en Colombia. Se constituye rápido y deja mucha libertad para escribir las reglas. Esa libertad es su mayor ventaja y también su riesgo: unos estatutos copiados de un modelo sirven para registrar la sociedad, pero no para resolver el primer desacuerdo entre socios.",
+  "secciones": [
+    {
+      "id": "que-es-una-sas",
+      "titulo": "Qué es una SAS y por qué se usa tanto",
+      "bloques": [
+        "La SAS es una sociedad de capital creada por la Ley 1258 de 2008. Puede constituirla una sola persona o varias, naturales o jurídicas. Los accionistas responden, por regla general, hasta el monto de sus aportes. Su patrimonio personal queda separado de las deudas de la empresa.",
+        "Esa separación tiene límites. Cuando la sociedad se usa para defraudar la ley o para perjudicar a terceros, los accionistas y administradores que participaron pueden terminar respondiendo con su propio patrimonio.",
+        "La SAS se prefiere porque sus trámites son sencillos y porque la ley deja a los socios definir casi todo: cómo se administra, cómo se toman las decisiones y cómo entra o sale un accionista."
+      ]
+    },
+    {
+      "id": "como-se-constituye",
+      "titulo": "Cómo se constituye",
+      "bloques": [
+        "La SAS nace con un documento privado que se inscribe en el registro mercantil de la Cámara de Comercio del domicilio de la sociedad. No necesita escritura pública, salvo cuando los aportes incluyen bienes cuya transferencia la exige, como un inmueble.",
+        "En términos prácticos, los pasos son estos:",
+        {
+          "lista": [
+            "Verificar que el nombre esté disponible.",
+            "Redactar el documento de constitución con los estatutos.",
+            "Autenticar las firmas de quienes lo suscriben, antes de la inscripción.",
+            "Inscribirlo en la Cámara de Comercio y obtener la matrícula mercantil.",
+            "Tramitar el registro tributario y, si la actividad lo requiere, los permisos del sector."
+          ]
+        },
+        "Mientras el documento no esté inscrito, la sociedad no existe como persona jurídica distinta de sus socios, y quienes actúan en su nombre responden personalmente."
+      ]
+    },
+    {
+      "id": "lo-que-exige-la-ley",
+      "titulo": "Lo que la ley exige en el documento",
+      "bloques": [
+        "El documento de constitución debe expresar, como mínimo:",
+        {
+          "lista": [
+            "Nombre, identificación y domicilio de los accionistas.",
+            "La razón social, seguida de las palabras «sociedad por acciones simplificada» o de la sigla S.A.S.",
+            "El domicilio principal de la sociedad y el de sus sucursales, si las hay.",
+            "El término de duración. Si no se dice nada, se entiende que es indefinido.",
+            "Las actividades principales. Si no se detallan, la sociedad puede realizar cualquier actividad lícita.",
+            "El capital autorizado, suscrito y pagado, y la clase, el número y el valor de las acciones.",
+            "La forma de administración y el nombre y las facultades de quien la administra. Debe haber, al menos, un representante legal."
+          ]
+        },
+        "Con eso la Cámara de Comercio inscribe la sociedad. Lo que sigue es lo que la ley no exige, pero la práctica sí."
+      ]
+    },
+    {
+      "id": "clausulas-que-conviene-pensar",
+      "titulo": "Las cláusulas que conviene pensar bien",
+      "bloques": [
+        "Los problemas entre socios casi nunca aparecen en el primer año. Aparecen cuando la empresa vale algo, cuando uno quiere salir o cuando dejan de estar de acuerdo. Los estatutos deberían responder desde el principio estas preguntas:",
+        {
+          "lista": [
+            "**Quién decide qué:** qué puede hacer el representante legal por su cuenta y qué necesita autorización de la asamblea. Conviene poner límites por tipo de acto.",
+            "**Con qué mayoría se decide:** la ley permite pactar mayorías especiales para ciertas decisiones, como vender activos importantes, endeudarse o admitir nuevos socios.",
+            "**Cómo se venden las acciones:** el derecho de preferencia obliga a ofrecerlas primero a los demás accionistas. También puede pactarse que la venta requiera autorización.",
+            "**Qué pasa si un socio quiere salir o deja de trabajar en la empresa:** cómo se valoran sus acciones y quién puede comprarlas.",
+            "**Cómo se resuelve un empate:** en sociedades de dos socios por partes iguales, un bloqueo puede paralizar la empresa.",
+            "**Cómo se resuelven los conflictos:** ante los jueces, ante la Superintendencia de Sociedades o por arbitraje, si así se pacta."
+          ]
+        },
+        "La ley permite también crear distintas clases de acciones, por ejemplo con dividendo preferencial o con voto múltiple. Son herramientas útiles cuando entra un inversionista o cuando los socios aportan cosas distintas: uno dinero y otro trabajo."
+      ]
+    },
+    {
+      "id": "errores-frecuentes",
+      "titulo": "Errores frecuentes",
+      "bloques": [
+        {
+          "lista": [
+            "Usar un modelo sin leerlo. Muchos formatos traen reglas que los socios nunca habrían aceptado si las hubieran entendido.",
+            "Dejar al representante legal sin límites, o con límites tan bajos que no puede operar.",
+            "Fijar un capital que no corresponde a lo que los socios van a aportar de verdad.",
+            "No documentar los aportes en especie, como equipos, marcas o desarrollos.",
+            "Confundir la sociedad con el bolsillo de los socios. Mezclar las cuentas es la forma más rápida de perder la separación de patrimonios.",
+            "Olvidar las obligaciones que empiezan después del registro: libros, actas, renovación de la matrícula y obligaciones tributarias y laborales."
+          ]
+        },
+        "Los estatutos se pueden reformar. Pero cambiar una regla cuando ya existe un conflicto es mucho más difícil que pactarla bien al comienzo."
+      ]
+    },
+    {
+      "id": "antes-de-firmar",
+      "titulo": "Antes de firmar",
+      "bloques": [
+        "Si va a constituir una sociedad con otras personas, conversen antes sobre lo incómodo: qué aporta cada uno, cuánto tiempo va a dedicar, quién manda y cómo se sale. Lo que acuerden debe quedar en los estatutos o en un acuerdo de accionistas.",
+        "El área de [derecho comercial](/areas/comercial) de la firma redacta estatutos a la medida y acompaña la constitución. Si está en ese momento, puede leer [qué definir antes de crear una empresa](/situaciones/voy-a-crear-una-empresa) o [escribirnos](/contacto) para revisar su caso."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Puedo crear una SAS yo solo?",
+      "respuesta": "Sí. La ley permite que la SAS tenga un único accionista, que puede ser una persona natural o jurídica."
+    },
+    {
+      "pregunta": "¿Necesito escritura pública para constituir una SAS?",
+      "respuesta": "No, por regla general. Basta un documento privado con firmas autenticadas, inscrito en la Cámara de Comercio. Se exige escritura cuando los aportes incluyen bienes cuya transferencia la requiere, como un inmueble."
+    },
+    {
+      "pregunta": "¿Respondo con mis bienes por las deudas de la SAS?",
+      "respuesta": "Por regla general no: la responsabilidad se limita a sus aportes. La excepción aparece cuando la sociedad se usa para defraudar la ley o para perjudicar a terceros."
+    },
+    {
+      "pregunta": "¿La SAS necesita junta directiva o revisor fiscal?",
+      "respuesta": "La junta directiva es opcional. El revisor fiscal solo es obligatorio cuando la sociedad supera los topes de activos o ingresos que fija la ley, o cuando una norma especial lo exige."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre los estatutos y un acuerdo de accionistas?",
+      "respuesta": "Los estatutos son públicos y obligan a la sociedad y a todos los accionistas. El acuerdo de accionistas es un contrato entre algunos o todos ellos, que puede mantenerse en reserva y regula asuntos como el voto o la venta de acciones."
+    },
+    {
+      "pregunta": "¿Puedo cambiar los estatutos después?",
+      "respuesta": "Sí. Se reforman por decisión de la asamblea o del accionista único, con la mayoría que exijan la ley y los propios estatutos, y la reforma se inscribe en la Cámara de Comercio."
+    }
+  ]
+}

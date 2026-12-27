@@ -97,8 +97,17 @@ jobs:
       - name: Install dependencies
         run: npm ci --ignore-scripts # no lifecycle scripts en el job con credenciales
 
+      # Medición: cada herramienta se enciende con una variable del repositorio
+      # (Settings > Secrets and variables > Actions). Vacía = apagada. Ver docs/MEDICION.md.
       - name: Build
         run: npm run build
+        env:
+          VITE_GA_ID: ${{ secrets.VITE_GA_ID || vars.VITE_GA_ID }}
+          VITE_GTM_ID: ${{ secrets.VITE_GTM_ID || vars.VITE_GTM_ID }}
+          VITE_META_PIXEL_ID: ${{ secrets.VITE_META_PIXEL_ID || vars.VITE_META_PIXEL_ID }}
+          VITE_GOOGLE_ADS_ID: ${{ secrets.VITE_GOOGLE_ADS_ID || vars.VITE_GOOGLE_ADS_ID }}
+          VITE_GOOGLE_ADS_CONVERSION_LABEL: ${{ secrets.VITE_GOOGLE_ADS_CONVERSION_LABEL || vars.VITE_GOOGLE_ADS_CONVERSION_LABEL }}
+          VITE_CF_BEACON_TOKEN: ${{ secrets.VITE_CF_BEACON_TOKEN || vars.VITE_CF_BEACON_TOKEN }}
 
       # Sube dist/ + functions/ a Cloudflare Pages. Los secrets de la Function
       # (RESEND_API_KEY, etc.) NO van aquí: viven en Cloudflare -> Pages -> Settings.

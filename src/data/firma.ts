@@ -14,6 +14,28 @@ export const FIRMA = {
 } as const;
 
 /**
+ * Datos legales y sedes. Los dio Tomás el 27-dic-2026 (los confirmó con la firma);
+ * siguen en docs/REVISION-LEGAL.md hasta cotejarlos con el certificado de Cámara
+ * de Comercio. La firma no informó NIT: cuando lo haya, se agrega aquí y sale
+ * solo en la política de datos.
+ */
+export const LEGAL_FIRMA = {
+  razonSocial: 'Bonilla Gonzalez Abogados S.A.S',
+  nit: '',
+  /** Correo para consultas y reclamos sobre datos personales. */
+  correoDatos: 'gonzalezbonillaabogados@gmail.com',
+  horario: 'Lunes a viernes, de 8:00 a. m. a 5:00 p. m.',
+  /** Para los datos estructurados (schema.org). */
+  abre: '08:00',
+  cierra: '17:00',
+} as const;
+
+export const SEDES = [
+  { ciudad: 'Bogotá', region: 'Bogotá D.C.', direccion: 'Cra. 30 # 63F-17', principal: true },
+  { ciudad: 'Neiva', region: 'Huila', direccion: 'Calle 5 # 9-22', principal: false },
+] as const;
+
+/**
  * Envío del formulario por correo (Cloudflare Pages + Resend, functions/api/contacto.ts).
  * APAGADO hasta tener acceso al dominio de la firma para verificar un remitente:
  * mientras tanto el formulario abre WhatsApp con el mensaje ya escrito y no se

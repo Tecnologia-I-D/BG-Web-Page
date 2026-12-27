@@ -1,0 +1,137 @@
+{
+  "slug": "divorcio-de-mutuo-acuerdo-o-ante-juez-diferencias",
+  "titulo": "Divorcio de mutuo acuerdo o ante juez: en qué se diferencian",
+  "metaTitle": "Divorcio de mutuo acuerdo o ante juez: diferencias",
+  "descripcion": "Cómo se tramita un divorcio en Colombia cuando hay acuerdo y cuando no lo hay, qué debe definirse sobre hijos y bienes y qué documentos conviene reunir.",
+  "resumen": "Ante notaría cuando hay acuerdo, ante un juez cuando no lo hay. Qué cambia en cada camino y qué debe quedar resuelto sobre hijos y bienes.",
+  "etiqueta": "Familia",
+  "area": "familia",
+  "lead": "En Colombia un matrimonio puede terminar por dos caminos: el acuerdo de los dos cónyuges o la decisión de un juez. El primero es más corto y deja a la pareja el control de lo que se pacta. El segundo existe para cuando ese acuerdo no es posible. En ambos hay que resolver lo mismo: el vínculo, los hijos y los bienes.",
+  "secciones": [
+    {
+      "id": "que-termina-con-el-divorcio",
+      "titulo": "Qué termina con el divorcio",
+      "bloques": [
+        "El divorcio disuelve el matrimonio civil. Cuando el matrimonio fue religioso, lo que se obtiene es la cesación de sus efectos civiles, que para la ley tiene las mismas consecuencias.",
+        "Con el divorcio también se disuelve la sociedad conyugal, es decir, el patrimonio común que nació con el matrimonio. Disolverla no es repartirla: después hay que liquidarla, y eso puede hacerse en el mismo trámite o en uno posterior.",
+        "Lo que el divorcio no termina son las obligaciones con los hijos. Los dos siguen siendo padres, con los mismos deberes de cuidado y de sostenimiento."
+      ]
+    },
+    {
+      "id": "de-mutuo-acuerdo",
+      "titulo": "Cuando hay acuerdo",
+      "bloques": [
+        "Si los dos cónyuges quieren divorciarse y están de acuerdo en las condiciones, el trámite puede hacerse ante una notaría, por medio de un abogado. El acuerdo se eleva a escritura pública y con eso termina el matrimonio.",
+        "Ese acuerdo debe decir, como mínimo:",
+        {
+          "lista": [
+            "Que los dos quieren divorciarse.",
+            "Con quién vivirán los hijos menores de edad y cómo se relacionarán con el otro padre.",
+            "Cómo aportará cada uno al sostenimiento de los hijos.",
+            "Si habrá o no obligaciones de alimentos entre los cónyuges.",
+            "Qué pasará con la sociedad conyugal: si se liquida en ese momento o después."
+          ]
+        },
+        "Cuando hay hijos menores de edad, el acuerdo sobre ellos lo revisa antes un defensor de familia, que verifica que sus derechos queden protegidos.",
+        "El mutuo acuerdo también puede tramitarse ante un juez de familia. La notaría suele ser el camino más ágil."
+      ]
+    },
+    {
+      "id": "ante-juez",
+      "titulo": "Cuando no hay acuerdo",
+      "bloques": [
+        "Si uno de los dos no quiere divorciarse, o quieren pero no logran ponerse de acuerdo en las condiciones, el camino es una demanda ante un juez de familia.",
+        "Quien demanda debe invocar una de las causales que establece la ley. Algunas se basan en una conducta del otro cónyuge, como el incumplimiento grave de los deberes del matrimonio o los maltratos. Otras no dependen de la culpa de nadie, como la separación de hecho durante el tiempo que la ley exige.",
+        "Desde finales de 2024 la ley incluye además una causal distinta: la sola voluntad de cualquiera de los cónyuges. Quien la invoca debe acompañar su demanda con una propuesta sobre los efectos del divorcio, es decir, sobre los hijos, los alimentos y los bienes.",
+        "En el proceso, el juez decide lo que la pareja no pudo acordar. Mientras llega la sentencia puede tomar medidas provisionales sobre la custodia, los alimentos y la vivienda."
+      ]
+    },
+    {
+      "id": "diferencias",
+      "titulo": "Las diferencias, lado a lado",
+      "bloques": [
+        {
+          "tabla": {
+            "titulo": "Divorcio de mutuo acuerdo y divorcio ante juez sin acuerdo.",
+            "columnas": [
+              "Aspecto",
+              "De mutuo acuerdo",
+              "Ante juez, sin acuerdo"
+            ],
+            "filas": [
+              [
+                "Quién decide las condiciones",
+                "Los cónyuges",
+                "El juez, en lo que no haya acuerdo"
+              ],
+              [
+                "Dónde se tramita",
+                "Notaría o juzgado de familia",
+                "Juzgado de familia"
+              ],
+              [
+                "Qué se necesita",
+                "Un acuerdo completo y un abogado",
+                "Una demanda, una causal y pruebas"
+              ],
+              [
+                "Duración",
+                "Corta",
+                "Mayor, según el juzgado y el caso"
+              ],
+              [
+                "Desgaste para la familia",
+                "Menor",
+                "Mayor"
+              ]
+            ]
+          }
+        },
+        "Un proceso que empieza sin acuerdo puede terminar con uno. Es frecuente que, ya con abogados y con la información sobre la mesa, la pareja logre pactar y el trámite se acorte."
+      ]
+    },
+    {
+      "id": "que-conviene-preparar",
+      "titulo": "Qué conviene preparar",
+      "bloques": [
+        "Para cualquiera de los dos caminos, reúna desde ya:",
+        {
+          "lista": [
+            "El registro civil de matrimonio y los registros civiles de nacimiento de los hijos.",
+            "La lista de los bienes y de las deudas de la pareja, con sus soportes.",
+            "Los gastos mensuales de los hijos: educación, salud, vivienda, alimentación y recreación.",
+            "Las capitulaciones, si las hubo."
+          ]
+        },
+        "Mientras decide, evite vender o traspasar bienes, sacar a los hijos del lugar donde viven sin acuerdo o firmar documentos que no entiende. Si ya está en esa situación, puede leer [qué conviene hacer primero en un divorcio o una separación](/situaciones/divorcio-o-separacion).",
+        "El área de [derecho de familia](/areas/familia) de la firma acompaña los dos caminos y procura primero el acuerdo. Si quiere revisar su caso con reserva, puede [escribirnos](/contacto)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Puedo divorciarme si mi cónyuge no quiere?",
+      "respuesta": "Sí. Cuando no hay acuerdo, el divorcio se pide ante un juez de familia con una de las causales de la ley, que hoy incluyen la sola voluntad de cualquiera de los cónyuges."
+    },
+    {
+      "pregunta": "¿Necesito abogado para divorciarme en notaría?",
+      "respuesta": "Sí. El trámite notarial se hace por medio de un abogado, que redacta el acuerdo y lo presenta ante la notaría."
+    },
+    {
+      "pregunta": "¿Qué pasa con los bienes?",
+      "respuesta": "Con el divorcio se disuelve la sociedad conyugal y después se liquida: se hace el inventario de bienes y deudas y se reparte. Puede hacerse en el mismo trámite o más adelante."
+    },
+    {
+      "pregunta": "¿Con quién se quedan los hijos?",
+      "respuesta": "Lo definen los padres en su acuerdo o, si no lo hay, un juez. El criterio es lo que más conviene a los hijos, y lo decidido se puede revisar cuando cambian las circunstancias."
+    },
+    {
+      "pregunta": "¿Un matrimonio católico se puede divorciar?",
+      "respuesta": "Ante la ley civil se obtiene la cesación de los efectos civiles del matrimonio religioso, con las mismas consecuencias de un divorcio. La nulidad religiosa es un trámite aparte ante la autoridad eclesiástica."
+    },
+    {
+      "pregunta": "¿Separarse de hecho es lo mismo que divorciarse?",
+      "respuesta": "No. Vivir separados no termina el matrimonio ni la sociedad conyugal. Mientras no haya divorcio o una separación formal, los bienes que se adquieran pueden seguir siendo comunes."
+    }
+  ]
+}
