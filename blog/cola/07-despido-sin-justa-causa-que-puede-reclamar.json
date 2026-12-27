@@ -1,0 +1,131 @@
+{
+  "slug": "despido-sin-justa-causa-que-puede-reclamar",
+  "titulo": "Despido sin justa causa: qué puede reclamar",
+  "metaTitle": "Despido sin justa causa: qué puede reclamar",
+  "descripcion": "Qué es un despido sin justa causa en Colombia, cómo se calcula la indemnización según el contrato, cuándo procede el reintegro y qué hacer en los primeros días.",
+  "resumen": "El empleador puede terminar el contrato sin justa causa, pero debe indemnizar. De qué depende la suma y cuándo el despido no produce efectos.",
+  "etiqueta": "Laboral",
+  "area": "laboral-y-seguridad-social",
+  "lead": "En Colombia un empleador puede terminar un contrato de trabajo sin tener una justa causa. Lo que no puede es hacerlo gratis: debe pagar una indemnización, además de la liquidación. Y hay casos en los que ni siquiera pagando puede despedir sin un permiso previo.",
+  "secciones": [
+    {
+      "id": "justa-causa-o-no",
+      "titulo": "Con justa causa o sin ella",
+      "bloques": [
+        "La ley trae una lista de justas causas para terminar el contrato, como el incumplimiento grave de las obligaciones del trabajador o los actos de violencia en el trabajo. Si el empleador invoca una de ellas, no debe indemnización.",
+        "Para que esa justa causa valga, el empleador debe decirle al trabajador, en el momento del despido, cuál es el motivo. No puede cambiarlo ni agregarle razones después. Cuando el motivo es una falta, además debe haberle dado la oportunidad de explicarse.",
+        "Cuando no existe una justa causa, o la que se alegó no se puede probar, el despido es sin justa causa. El contrato termina, pero nace el derecho a la indemnización."
+      ]
+    },
+    {
+      "id": "la-indemnizacion",
+      "titulo": "De qué depende la indemnización",
+      "bloques": [
+        "La ley fija la indemnización según el tipo de contrato:",
+        {
+          "tabla": {
+            "titulo": "Indemnización por despido sin justa causa según el tipo de contrato.",
+            "columnas": [
+              "Tipo de contrato",
+              "Cómo se calcula"
+            ],
+            "filas": [
+              [
+                "A término fijo",
+                "Los salarios del tiempo que faltaba para terminar el plazo pactado"
+              ],
+              [
+                "Por obra o labor",
+                "Los salarios del tiempo que faltaba para terminar la obra, con un mínimo legal"
+              ],
+              [
+                "A término indefinido",
+                "Una tabla legal que combina el salario y los años de servicio"
+              ]
+            ]
+          }
+        },
+        "En el contrato a término indefinido la suma crece con la antigüedad, y la tabla es distinta según el nivel salarial del trabajador.",
+        "La base es el salario real. Si usted recibía comisiones, bonificaciones habituales o pagos por fuera de la nómina, la indemnización debe calcularse con ellos. Es el mismo problema que aparece en la liquidación, y suele ser la diferencia más grande entre lo que la empresa ofrece y lo que la ley ordena."
+      ]
+    },
+    {
+      "id": "ademas-de-la-indemnizacion",
+      "titulo": "Lo que se debe además de la indemnización",
+      "bloques": [
+        "La indemnización no reemplaza la liquidación. Se suman. El empleador debe pagar los salarios pendientes, las cesantías y sus intereses, la prima de servicios y las vacaciones no disfrutadas.",
+        "Si el pago se demora sin justificación, la ley prevé una sanción adicional por la mora. También puede haberla cuando las cesantías no se consignaron a tiempo en el fondo durante la relación laboral."
+      ]
+    },
+    {
+      "id": "cuando-no-pueden-despedir",
+      "titulo": "Cuándo no pueden despedirlo, ni siquiera pagando",
+      "bloques": [
+        "Algunas personas tienen una protección especial llamada estabilidad laboral reforzada. Para despedirlas, el empleador necesita una autorización previa del Ministerio del Trabajo o de un juez, según el caso. Entre ellas están:",
+        {
+          "lista": [
+            "Las trabajadoras en embarazo o en licencia de maternidad, y en ciertos casos su pareja.",
+            "Las personas con una condición de salud que les dificulta de forma sustancial su trabajo, estén o no calificadas.",
+            "Los trabajadores con fuero sindical.",
+            "Quienes están próximos a cumplir los requisitos para pensionarse, en los casos que ha señalado la jurisprudencia.",
+            "Quienes presentaron una queja de acoso laboral, durante el periodo que protege la ley."
+          ]
+        },
+        "Un despido sin esa autorización no produce efectos. El trabajador puede pedir el reintegro, el pago de los salarios que dejó de recibir y, en algunos casos, una indemnización adicional.",
+        "Si usted estaba en una de estas situaciones, no firme una renuncia ni un acuerdo de retiro sin asesoría. Lo que se firma con prisa en esa reunión es difícil de deshacer."
+      ]
+    },
+    {
+      "id": "renuncia-presionada",
+      "titulo": "La renuncia que no fue voluntaria",
+      "bloques": [
+        "Hay despidos que se disfrazan. A veces la empresa presiona al trabajador para que renuncie, o le presenta un acuerdo de terminación «de mutuo acuerdo» con una suma menor a la indemnización.",
+        "Otras veces es el trabajador quien se ve obligado a renunciar por culpa del empleador: no le pagan, lo maltratan o le cambian las condiciones sin razón. A eso se le llama despido indirecto. Si en la carta de renuncia el trabajador explica esos motivos y luego los prueba, tiene derecho a la misma indemnización de un despido sin justa causa.",
+        "Por eso importa tanto lo que diga la carta. Una renuncia que solo dice «por motivos personales» cierra esa puerta."
+      ]
+    },
+    {
+      "id": "primeros-dias",
+      "titulo": "Qué hacer en los primeros días",
+      "bloques": [
+        {
+          "lista": [
+            "Pida la carta de terminación por escrito y guárdela.",
+            "No firme acuerdos, paz y salvos ni transacciones el mismo día. Pida copia y revíselos.",
+            "Reúna el contrato, los desprendibles de pago, los correos y los mensajes sobre su trabajo y sobre el despido.",
+            "Anote fechas: ingreso, despido, última incapacidad, última consignación de cesantías.",
+            "Si tiene una condición de salud, pida su historia clínica y las recomendaciones médicas.",
+            "Consulte pronto. Los derechos laborales tienen un término para reclamarse."
+          ]
+        },
+        "Muchos de estos casos se resuelven en una conciliación, sin llegar a juicio, cuando las cuentas están bien hechas. Puede empezar por [qué hacer si lo despidieron](/situaciones/me-despidieron). El área de [derecho laboral](/areas/laboral-y-seguridad-social) de la firma revisa la terminación, calcula lo que corresponde y lo representa. Para una revisión de su caso, [escríbanos](/contacto)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Me pueden despedir sin darme una razón?",
+      "respuesta": "Sí, pero en ese caso el despido es sin justa causa y el empleador debe pagar la indemnización que fija la ley, además de la liquidación. La excepción son las personas con estabilidad laboral reforzada."
+    },
+    {
+      "pregunta": "¿La indemnización es igual para todos?",
+      "respuesta": "No. Depende del tipo de contrato, del salario y, en los contratos a término indefinido, de los años de servicio."
+    },
+    {
+      "pregunta": "¿Tengo derecho a indemnización si renuncio?",
+      "respuesta": "Por regla general no. La excepción es el despido indirecto: cuando la renuncia se debe a incumplimientos graves del empleador, expresados en la carta de renuncia y probados después."
+    },
+    {
+      "pregunta": "¿Me pueden despedir estando incapacitado?",
+      "respuesta": "Si su condición de salud le dificulta de forma sustancial el trabajo, el empleador necesita autorización previa del Ministerio del Trabajo. Sin ella, el despido puede quedar sin efectos."
+    },
+    {
+      "pregunta": "¿Es válido el acuerdo de retiro que me ofrecen?",
+      "respuesta": "Puede serlo si es voluntario y no desconoce derechos ciertos. Antes de firmarlo, compare la suma ofrecida con la indemnización y la liquidación que le corresponderían."
+    },
+    {
+      "pregunta": "¿Dónde reclamo si no me pagan?",
+      "respuesta": "Puede citar al empleador a una conciliación ante el Ministerio del Trabajo o presentar una demanda ante un juez laboral. Ambas vías tienen un término, por lo que conviene no esperar."
+    }
+  ]
+}

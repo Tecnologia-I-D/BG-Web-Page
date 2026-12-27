@@ -1,9 +1,11 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { CircleCheck, TriangleAlert } from 'lucide-react';
 import { AREAS } from '../../data/areas';
 import { MEMBRESIAS } from '../../data/membresias';
 import { ENVIO_POR_CORREO, whatsappLink } from '../../data/firma';
+import { POLITICA_PATH } from '../../data/legal';
+import { trackContactClick, trackLead } from '../../lib/tracking';
 
 type Estado = 'inicial' | 'enviando' | 'enviado' | 'error';
 
@@ -42,6 +44,8 @@ export default function ContactForm() {
       const destino = whatsappLink(texto);
       setEnlace(destino);
       window.open(destino, '_blank', 'noopener,noreferrer');
+      // El envío abre WhatsApp: cuenta como el contacto del sitio (solo se registra con permiso).
+      trackContactClick('whatsapp');
       setEstado('enviado');
       return;
     }
@@ -61,6 +65,8 @@ export default function ContactForm() {
           website: data.get('website'),
         }),
       });
+      // Envío por correo: es la conversión del sitio (solo se registra con permiso).
+      if (response.ok) trackLead();
       setEstado(response.ok ? 'enviado' : 'error');
     } catch {
       setEstado('error');
@@ -161,7 +167,13 @@ export default function ContactForm() {
 
           <label className="mt-6 flex items-start gap-3 text-sm text-noche/80">
             <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 flex-none accent-[#7a5c22]" />
-            <span>Autorizo a Bonilla González Abogados a usar estos datos para responder mi consulta. *</span>
+            <span>
+              Autorizo a Bonilla González Abogados a usar estos datos para responder mi consulta, según su{' '}
+              <Link to={POLITICA_PATH} className="font-bold text-bronce underline underline-offset-4">
+                política de tratamiento de datos
+              </Link>
+              . *
+            </span>
           </label>
         </>
       )}
@@ -191,6 +203,15 @@ export default function ContactForm() {
       >
         {!ENVIO_POR_CORREO ? 'Enviar por WhatsApp' : estado === 'enviando' ? 'Enviando…' : 'Enviar mensaje'}
       </button>
+      {!ENVIO_POR_CORREO && (
+        <p className="mt-4 text-sm text-noche/70">
+          Al escribirnos, la firma trata sus datos para responderle, según su{' '}
+          <Link to={POLITICA_PATH} className="font-bold text-bronce underline underline-offset-4">
+            política de tratamiento de datos
+          </Link>
+          .
+        </p>
+      )}
     </form>
   );
 }

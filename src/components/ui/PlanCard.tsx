@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import Boton from './Boton';
 import type { Membresia } from '../../data/membresias';
 import { whatsappLink } from '../../data/firma';
@@ -63,10 +63,9 @@ export default function PlanCard({ membresia, visible, delay }: PlanCardProps) {
           </Boton>
           <Link
             to={membresiaPath(membresia.slug)}
-            className={`group inline-flex items-center justify-center gap-1.5 text-sm font-bold ${destacada ? 'text-bronce' : 'text-dorado'}`}
+            className={`trazo centro self-center text-sm font-bold ${destacada ? 'text-bronce' : 'text-dorado'}`}
           >
             Ver qué incluye
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
           </Link>
         </div>
       </article>

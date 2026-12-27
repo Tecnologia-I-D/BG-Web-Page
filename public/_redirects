@@ -1,0 +1,14 @@
+# Cloudflare Pages: redirecciones 301 del sitio anterior (bonillagonzalezabogados.com).
+# Solo van las direcciones que cambian de nombre; las demás (/areas/penal, /areas/civil,
+# /areas/comercial y /areas/familia) son iguales en el sitio nuevo.
+# Sirven desde el día en que el dominio apunte a este sitio: así no se pierde lo que
+# Google ya conoce de esas páginas. La primera regla que coincide gana.
+
+# Áreas
+/areas/laboral-seguridad-social              /areas/laboral-y-seguridad-social              301
+/areas/administrativo-contratacion-estatal   /areas/administrativo-y-contratacion-estatal   301
+
+# Membresías
+/membresias/personal      /membresias/bg-personal      301
+/membresias/familiar      /membresias/bg-familiar      301
+/membresias/corporativo   /membresias/bg-corporativo   301

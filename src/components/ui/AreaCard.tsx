@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import type { MouseEvent as ReactMouseEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import Grabado from './Grabado';
 import type { Area } from '../../data/areas';
 import { areaPath } from '../../lib/routes';
@@ -69,10 +68,7 @@ export default function AreaCard({ area, numero, visible, delay, compacta = fals
           <span className="text-sm font-bold tracking-[0.25em] text-dorado">{String(numero).padStart(2, '0')}</span>
           <h3 className={`relative text-balance ${compacta ? 'mt-10 text-xl' : 'mt-20 text-2xl'}`}>{area.nombre}</h3>
           {!compacta && <p className="relative mt-3 flex-1 text-sm leading-relaxed text-papel/70">{area.resumen}</p>}
-          <span className={`relative inline-flex items-center gap-1.5 text-sm font-bold text-dorado ${compacta ? 'mt-4' : 'mt-6'}`}>
-            Ver el área
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-          </span>
+          <span className={`trazo relative self-start text-sm font-bold text-dorado ${compacta ? 'mt-4' : 'mt-6'}`}>Ver el área</span>
         </div>
       </Link>
     </div>

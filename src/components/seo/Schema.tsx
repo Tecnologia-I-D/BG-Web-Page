@@ -6,9 +6,13 @@
 import { AREAS, type Area } from '../../data/areas';
 import { MEMBRESIAS, type Membresia } from '../../data/membresias';
 import { EQUIPO } from '../../data/equipo';
-import { FIRMA } from '../../data/firma';
+import { FIRMA, LEGAL_FIRMA, SEDES } from '../../data/firma';
 import { SITE } from '../../lib/seo';
 import { areaPath, membresiaPath } from '../../lib/routes';
+import { seoDeArea, type Pregunta } from '../../data/areasSeo';
+import type { Situacion } from '../../data/situaciones';
+import { SITUACIONES_PATH, situacionPath } from '../../lib/routes';
+import { ARTICULOS, BLOG_PATH, articuloPath, textoPlano, type Articulo } from '../../lib/blog';
 
 const FIRMA_ID = `${SITE}/#firma`;
 const WEB_ID = `${SITE}/#website`;
@@ -62,6 +66,25 @@ const migas = (items: { nombre: string; path: string }[]) => ({
   })),
 });
 
+/** Dirección de una sede para schema.org. */
+const direccion = (sede: (typeof SEDES)[number]) => ({
+  '@type': 'PostalAddress',
+  streetAddress: sede.direccion,
+  addressLocality: sede.ciudad,
+  addressRegion: sede.region,
+  addressCountry: 'CO',
+});
+
+/** Lunes a viernes, con el horario que informó la firma. */
+const HORARIO = [
+  {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: LEGAL_FIRMA.abre,
+    closes: LEGAL_FIRMA.cierra,
+  },
+];
+
 /** La firma y el sitio: va en todas las páginas (Layout). */
 export function SchemaFirma() {
   return (
@@ -79,6 +102,19 @@ export function SchemaFirma() {
             image: `${SITE}/og/inicio.jpg`,
             telephone: FIRMA.telefono,
             email: FIRMA.correo,
+            legalName: LEGAL_FIRMA.razonSocial,
+            // Ficha de negocio: la sede principal va en la firma y la otra, como sede propia.
+            address: direccion(SEDES[0]),
+            openingHoursSpecification: HORARIO,
+            department: SEDES.slice(1).map((sede) => ({
+              '@type': 'LegalService',
+              name: `${FIRMA.nombre} · ${sede.ciudad}`,
+              url: `${SITE}/contacto`,
+              image: `${SITE}/og/inicio.jpg`,
+              telephone: FIRMA.telefono,
+              address: direccion(sede),
+              openingHoursSpecification: HORARIO,
+            })),
             areaServed: COLOMBIA,
             knowsAbout: AREAS.map((area) => area.nombre),
             founder: EQUIPO.map((abogado) => ({ '@type': 'Person', name: abogado.nombre })),
@@ -121,6 +157,87 @@ export function Migas({ items }: { items: { nombre: string; path: string }[] }) 
   return <JsonLd data={{ '@context': 'https://schema.org', ...migas(items) }} />;
 }
 
+/** Preguntas frecuentes de una página, para los resultados enriquecidos. */
+const preguntas = (lista: Pregunta[]) => ({
+  '@type': 'FAQPage',
+  mainEntity: lista.map((p) => ({ '@type': 'Question', name: p.pregunta, acceptedAnswer: { '@type': 'Answer', text: p.respuesta } })),
+});
+
+/** Índice del blog: la lista de artículos publicados. */
+export function SchemaBlog() {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Blog',
+            '@id': `${SITE}${BLOG_PATH}#blog`,
+            name: `Blog de ${FIRMA.nombre}`,
+            url: SITE + BLOG_PATH,
+            inLanguage: 'es-CO',
+            publisher: { '@id': FIRMA_ID },
+            blogPost: ARTICULOS.map((a) => ({ '@type': 'BlogPosting', headline: a.titulo, url: SITE + articuloPath(a.slug), datePublished: a.fecha })),
+          },
+          migas([{ nombre: 'Blog', path: BLOG_PATH }]),
+        ],
+      }}
+    />
+  );
+}
+
+/** Un artículo: BlogPosting, sus preguntas y la ruta de migas. */
+export function SchemaArticulo({ articulo }: { articulo: Articulo }) {
+  const url = SITE + articuloPath(articulo.slug);
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BlogPosting',
+            '@id': `${url}#articulo`,
+            headline: articulo.titulo,
+            description: articulo.descripcion,
+            articleSection: articulo.etiqueta,
+            inLanguage: 'es-CO',
+            datePublished: articulo.fecha,
+            dateModified: articulo.actualizado,
+            author: { '@id': FIRMA_ID },
+            publisher: { '@id': FIRMA_ID },
+            image: `${SITE}/og/inicio.jpg`,
+            url,
+            mainEntityOfPage: url,
+            isPartOf: { '@id': WEB_ID },
+          },
+          preguntas(articulo.preguntas.map((p) => ({ pregunta: p.pregunta, respuesta: textoPlano(p.respuesta) }))),
+          migas([
+            { nombre: 'Blog', path: BLOG_PATH },
+            { nombre: articulo.titulo, path: articuloPath(articulo.slug) },
+          ]),
+        ],
+      }}
+    />
+  );
+}
+
+export function SchemaSituacion({ situacion }: { situacion: Situacion }) {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@graph': [
+          preguntas(situacion.preguntas),
+          migas([
+            { nombre: 'Situaciones frecuentes', path: SITUACIONES_PATH },
+            { nombre: situacion.nombre, path: situacionPath(situacion.slug) },
+          ]),
+        ],
+      }}
+    />
+  );
+}
+
 export function SchemaArea({ area }: { area: Area }) {
   return (
     <JsonLd
@@ -128,6 +245,7 @@ export function SchemaArea({ area }: { area: Area }) {
         '@context': 'https://schema.org',
         '@graph': [
           servicio(area),
+          ...(seoDeArea(area.slug) ? [preguntas(seoDeArea(area.slug)!.preguntas)] : []),
           migas([
             { nombre: 'Áreas de práctica', path: '/areas' },
             { nombre: area.nombre, path: areaPath(area.slug) },

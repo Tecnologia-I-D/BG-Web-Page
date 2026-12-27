@@ -1,0 +1,109 @@
+{
+  "slug": "me-estafaron-como-denunciar-y-que-esperar",
+  "titulo": "Me estafaron: cómo denunciar y qué esperar",
+  "metaTitle": "Me estafaron: cómo denunciar y qué esperar",
+  "descripcion": "Qué es el delito de estafa en Colombia, en qué se diferencia de un incumplimiento, cómo presentar la denuncia, qué pruebas guardar y qué esperar del proceso.",
+  "resumen": "No todo incumplimiento es una estafa. Cuándo hay delito, qué hacer en las primeras horas, cómo denunciar y cómo buscar la reparación.",
+  "etiqueta": "Penal",
+  "area": "penal",
+  "lead": "Después de una estafa, lo primero que aparece es la rabia y lo segundo, la prisa. Las dos son comprensibles, pero lo que más ayuda en las primeras horas es el orden: frenar el daño, guardar las pruebas y denunciar bien. De eso depende, en buena parte, que el caso avance.",
+  "secciones": [
+    {
+      "id": "que-es-una-estafa",
+      "titulo": "Qué es una estafa y qué no lo es",
+      "bloques": [
+        "El Código Penal sanciona a quien obtiene un provecho ilícito, para sí o para otro, con perjuicio ajeno, induciendo o manteniendo a una persona en error por medio de artificios o engaños.",
+        "En palabras simples, deben coincidir cuatro cosas: un engaño, que ese engaño lo haya hecho caer en un error, que por ese error usted haya entregado algo, y que eso le haya causado un perjuicio y le haya dado un provecho a otro.",
+        "La clave es el engaño, y que haya existido desde antes. Por eso no todo incumplimiento es una estafa. Si alguien le vendió algo, de verdad pensaba cumplir y después no pudo, hay un incumplimiento de contrato, que se reclama por la vía civil. Si desde el comienzo montó una apariencia falsa para quedarse con su dinero, hay un delito.",
+        "La diferencia no siempre es evidente, y es lo primero que evalúa un fiscal. Una denuncia que solo cuenta un incumplimiento suele terminar archivada."
+      ]
+    },
+    {
+      "id": "primeras-horas",
+      "titulo": "Qué hacer en las primeras horas",
+      "bloques": [
+        {
+          "lista": [
+            "**Avise a su banco de inmediato.** Reporte la operación, pida el bloqueo de sus productos y solicite que se intente retener el dinero en la cuenta de destino. Pida el número del caso.",
+            "**Cambie las contraseñas** de su correo, su banca y sus redes, si entregó datos o instaló algo que le pidieron.",
+            "**No siga pagando.** Es frecuente que pidan un pago más para «liberar» el dinero o para un supuesto trámite.",
+            "**No borre nada.** Ni las conversaciones, ni los correos, ni las llamadas.",
+            "**No confronte ni amenace** a quien lo engañó. Puede alertarlo y complicar su propio caso."
+          ]
+        },
+        "Desconfíe también de quienes le ofrecen recuperar su dinero a cambio de un pago anticipado. Es una segunda estafa muy común."
+      ]
+    },
+    {
+      "id": "pruebas",
+      "titulo": "Qué pruebas guardar",
+      "bloques": [
+        "La Fiscalía trabaja con lo que usted le entregue. Reúna y conserve en su formato original:",
+        {
+          "lista": [
+            "Las conversaciones completas, con los números de teléfono, usuarios y fechas visibles.",
+            "Los correos, con sus encabezados.",
+            "Los comprobantes de las transferencias o consignaciones y los datos de las cuentas de destino.",
+            "Los anuncios, perfiles, páginas web y enlaces, con capturas en las que se vea la dirección y la fecha.",
+            "Los contratos, facturas, recibos o documentos que le entregaron.",
+            "Los nombres y datos de quienes presenciaron los hechos o fueron víctimas del mismo engaño."
+          ]
+        },
+        "Las capturas de pantalla ayudan, pero no reemplazan el original. Conserve el teléfono y las cuentas desde donde ocurrió todo."
+      ]
+    },
+    {
+      "id": "como-denunciar",
+      "titulo": "Cómo y dónde denunciar",
+      "bloques": [
+        "La denuncia se presenta ante la Fiscalía General de la Nación, en sus sedes de atención o por sus canales virtuales. Cuando los hechos ocurrieron por internet, también puede reportarlos ante el centro cibernético de la Policía Nacional.",
+        "Una buena denuncia cuenta los hechos en orden, con fechas, y responde estas preguntas: quién lo contactó y cómo, qué le dijeron, por qué le creyó, qué entregó y cuándo, cómo supo que era un engaño y cuánto perdió. Explique con detalle en qué consistió el engaño, porque es lo que distingue el delito de un simple incumplimiento.",
+        "Tenga en cuenta el tiempo. En las estafas de menor cuantía la ley exige querella, que es la denuncia presentada por la propia víctima, y la querella tiene un término corto. Si lo deja pasar, pierde la posibilidad de que el caso se investigue."
+      ]
+    },
+    {
+      "id": "que-esperar",
+      "titulo": "Qué esperar del proceso",
+      "bloques": [
+        "Conviene tener expectativas realistas. La Fiscalía recibe un volumen muy alto de denuncias de este tipo y los tiempos son largos. Un caso con el responsable identificado, las pruebas en orden y varias víctimas tiene más posibilidades de avanzar que uno sin datos.",
+        "En los casos que exigen querella, la ley ordena intentar primero una conciliación. Es una oportunidad real de recuperar el dinero, porque a quien está investigado le conviene reparar.",
+        "Como víctima, usted tiene derecho a ser informado, a aportar pruebas, a ser oído y a pedir la reparación de los perjuicios. Puede actuar por medio de un abogado que represente sus intereses ante el fiscal y el juez.",
+        "La vía penal no es la única. Según el caso, puede ser más eficaz una demanda civil, una reclamación ante el banco o una acción de protección al consumidor. A veces lo indicado es combinar varias."
+      ]
+    },
+    {
+      "id": "cuando-buscar-abogado",
+      "titulo": "Cuándo conviene buscar un abogado",
+      "bloques": [
+        "Cuando la suma es importante, cuando hay varias víctimas, cuando el responsable es una empresa o alguien conocido, o cuando no está claro si es un delito o un incumplimiento. En esos casos, la forma de presentar la denuncia cambia el resultado.",
+        "Puede empezar por [qué hacer si fue víctima de un delito](/situaciones/fui-victima-de-un-delito). El área de [derecho penal](/areas/penal) de la firma representa a víctimas: redacta la denuncia, impulsa la investigación y busca la reparación. Puede [escribirnos](/contacto) con las pruebas que tenga."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Un incumplimiento de contrato es una estafa?",
+      "respuesta": "No necesariamente. Hay estafa cuando existió un engaño desde el comienzo para obtener el dinero. Si la persona pensaba cumplir y no pudo, el asunto es civil."
+    },
+    {
+      "pregunta": "¿Puedo recuperar mi dinero?",
+      "respuesta": "Depende de qué tan rápido se actúe, de si el responsable está identificado y de si tiene bienes. Avisar al banco de inmediato y denunciar pronto mejora las posibilidades, pero nadie puede garantizarlo."
+    },
+    {
+      "pregunta": "¿Tengo un plazo para denunciar?",
+      "respuesta": "Sí. En las estafas de menor cuantía la ley exige querella, que debe presentarse dentro de un término corto. En las demás, el delito también prescribe con el tiempo."
+    },
+    {
+      "pregunta": "¿Puedo denunciar si no sé quién me estafó?",
+      "respuesta": "Sí. Entregue todos los datos que tenga: números, cuentas, usuarios y enlaces. La identificación del responsable le corresponde a la Fiscalía."
+    },
+    {
+      "pregunta": "¿El banco debe devolverme el dinero?",
+      "respuesta": "Depende de cómo ocurrió la operación y de si el banco cumplió sus deberes de seguridad. Presente la reclamación por escrito; si la respuesta es negativa, existen otras vías para reclamar."
+    },
+    {
+      "pregunta": "¿Sirven las capturas de pantalla como prueba?",
+      "respuesta": "Sirven, pero son más sólidas cuando se conserva el original: el teléfono, la cuenta o el correo desde donde se hicieron."
+    }
+  ]
+}

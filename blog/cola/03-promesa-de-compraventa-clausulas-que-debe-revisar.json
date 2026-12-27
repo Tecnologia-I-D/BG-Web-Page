@@ -1,0 +1,111 @@
+{
+  "slug": "promesa-de-compraventa-clausulas-que-debe-revisar",
+  "titulo": "Promesa de compraventa: las cláusulas que debe revisar antes de firmar",
+  "metaTitle": "Promesa de compraventa: cláusulas que debe revisar",
+  "descripcion": "Qué es la promesa de compraventa de un inmueble en Colombia, qué debe decir para ser válida y qué cláusulas conviene revisar antes de firmar y entregar dinero.",
+  "resumen": "La promesa no lo hace dueño, pero lo obliga. Qué debe decir para ser válida, qué son las arras y qué revisar antes de entregar dinero.",
+  "etiqueta": "Civil",
+  "area": "civil",
+  "lead": "La promesa de compraventa es el documento en el que comprador y vendedor se obligan a firmar más adelante la escritura de un inmueble. Suele firmarse rápido, con el entusiasmo del negocio, y es justo el documento que define qué pasa si algo sale mal. Estas son las cláusulas que conviene leer dos veces.",
+  "secciones": [
+    {
+      "id": "que-es-la-promesa",
+      "titulo": "Qué es y para qué sirve",
+      "bloques": [
+        "La compraventa de un inmueble no se perfecciona con un documento privado. Exige escritura pública ante notario y su inscripción en la oficina de registro. Como entre el acuerdo y la escritura suele pasar un tiempo, mientras se aprueba un crédito o se desocupa el inmueble, las partes firman antes una promesa.",
+        "La promesa obliga a los dos a celebrar el contrato en la fecha pactada. No transfiere la propiedad. Quien promete comprar no es todavía dueño, aunque ya haya pagado una parte del precio o reciba las llaves."
+      ]
+    },
+    {
+      "id": "requisitos-de-validez",
+      "titulo": "Lo que debe decir para ser válida",
+      "bloques": [
+        "La ley exige que la promesa cumpla ciertos requisitos. Si falta alguno, puede no producir efectos:",
+        {
+          "lista": [
+            "Constar por escrito.",
+            "Referirse a un contrato que la ley permite celebrar.",
+            "Fijar la época en que se firmará la escritura, con un plazo o una condición determinados.",
+            "Identificar el negocio de forma tan completa que solo falte la escritura para perfeccionarlo."
+          ]
+        },
+        "En la práctica, eso significa que el documento debe traer la fecha, la hora y la notaría de la escritura, el inmueble plenamente identificado con su dirección, su matrícula inmobiliaria y sus linderos, y el precio con su forma de pago. Una promesa que dice «la escritura se firmará cuando salga el crédito», sin más, es una fuente segura de problemas."
+      ]
+    },
+    {
+      "id": "precio-y-forma-de-pago",
+      "titulo": "Precio y forma de pago",
+      "bloques": [
+        "Revise que el precio esté escrito en letras y en números y que cada pago tenga su fecha, su valor y su medio. Si una parte se paga con un crédito, la promesa debe decir qué pasa si el banco no lo aprueba o lo aprueba por menos.",
+        "Deje constancia de cada pago con un recibo o con el soporte de la transferencia. Los pagos en efectivo sin recibo son los más difíciles de probar después.",
+        "Verifique también que el valor que figura en la promesa sea el real. Declarar un precio menor para reducir impuestos y gastos tiene consecuencias legales y deja desprotegido al comprador si el negocio se deshace."
+      ]
+    },
+    {
+      "id": "arras-y-clausula-penal",
+      "titulo": "Arras y cláusula penal",
+      "bloques": [
+        "Las arras son la suma que el comprador entrega al firmar la promesa. Sus efectos dependen de cómo se pacten:",
+        {
+          "lista": [
+            "**Arras de retracto:** cualquiera de las partes puede arrepentirse. Quien las entregó las pierde, y quien las recibió debe devolverlas dobladas.",
+            "**Arras confirmatorias:** son parte del precio y señal de que el negocio es firme. No dan derecho a retractarse."
+          ]
+        },
+        "La cláusula penal es distinta: fija por anticipado una suma que debe pagar quien incumpla. Conviene que la promesa diga con claridad cuál de las dos figuras se pactó, porque cuando el texto es confuso la discusión termina ante un juez.",
+        "Pregunte siempre qué pasa con el dinero entregado si el negocio no se cierra por una causa que no es culpa de nadie, como la negativa del crédito."
+      ]
+    },
+    {
+      "id": "el-estado-del-inmueble",
+      "titulo": "El estado jurídico del inmueble",
+      "bloques": [
+        "Antes de firmar, pida un certificado de tradición y libertad reciente y confirme:",
+        {
+          "lista": [
+            "Que quien vende es quien figura como propietario, y que firman todos los dueños.",
+            "Que el inmueble no tiene hipotecas, embargos, demandas inscritas ni afectación a vivienda familiar o patrimonio de familia.",
+            "Que está al día en impuesto predial, valorización y administración.",
+            "Que el área y los linderos de los títulos coinciden con lo que usted vio."
+          ]
+        },
+        "Si existe una hipoteca que se va a cancelar con el precio, la promesa debe decir cómo y cuándo. Si el inmueble está arrendado, debe decir en qué condiciones se entrega. A esa revisión se le llama estudio de títulos, y es la parte más útil de todo el proceso."
+      ]
+    },
+    {
+      "id": "entrega-y-gastos",
+      "titulo": "Entrega y gastos",
+      "bloques": [
+        "La promesa debe fijar la fecha de la entrega material y el estado en que se entrega el inmueble: desocupado, con servicios al día y con un inventario si incluye muebles o equipos.",
+        "También conviene pactar quién paga cada gasto: los derechos notariales, el impuesto de registro, los derechos de registro y la retención en la fuente. La costumbre reparte unos por mitades y asigna otros a una sola de las partes, pero lo que vale es lo que quede escrito.",
+        "Si ya firmó y tiene dudas, o si la otra parte incumplió, el área de [derecho civil](/areas/civil) de la firma puede revisar el documento. También puede ver [qué revisar antes de comprar o vender un inmueble](/situaciones/voy-a-comprar-o-vender-un-inmueble) o [escribirnos](/contacto) con la promesa a la mano."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿La promesa de compraventa me hace dueño del inmueble?",
+      "respuesta": "No. La propiedad se transfiere con la escritura pública y su registro. La promesa solo obliga a las partes a firmar esa escritura en la fecha pactada."
+    },
+    {
+      "pregunta": "¿La promesa debe autenticarse en notaría?",
+      "respuesta": "La ley exige que conste por escrito. Autenticar las firmas no es un requisito de validez, pero es una práctica recomendable porque facilita probar quién firmó."
+    },
+    {
+      "pregunta": "¿Qué pasa si el vendedor no se presenta a firmar la escritura?",
+      "respuesta": "Quien sí cumplió puede dejar constancia de su asistencia en la notaría y después exigir el cumplimiento o la terminación del contrato, con los perjuicios o las sumas pactadas."
+    },
+    {
+      "pregunta": "¿Puedo retractarme después de firmar?",
+      "respuesta": "Depende de lo pactado. Si se acordaron arras de retracto, puede hacerlo perdiendo lo que entregó. Si no, retirarse es un incumplimiento y tiene las consecuencias previstas en la promesa."
+    },
+    {
+      "pregunta": "¿Qué pasa si el banco no aprueba el crédito?",
+      "respuesta": "Lo que diga la promesa. Si no se previó, quien no puede pagar queda en incumplimiento. Por eso conviene pactar esa situación de forma expresa."
+    },
+    {
+      "pregunta": "¿Sirve una promesa de compraventa verbal?",
+      "respuesta": "No. La promesa de un contrato de compraventa de inmueble debe constar por escrito para producir efectos."
+    }
+  ]
+}

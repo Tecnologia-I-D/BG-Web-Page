@@ -1,0 +1,141 @@
+{
+  "slug": "derecho-de-peticion-como-presentarlo-y-que-hacer-si-no-responden",
+  "titulo": "Derecho de petición: cómo presentarlo y qué hacer si no responden",
+  "metaTitle": "Derecho de petición: cómo presentarlo y plazos",
+  "descripcion": "Qué es el derecho de petición en Colombia, qué debe contener, en cuántos días deben responder las entidades y qué hacer cuando la respuesta no llega.",
+  "resumen": "Es gratuito, no exige abogado y obliga a responder de fondo. Qué debe llevar, cuánto tiempo tiene la entidad y qué hacer si guarda silencio.",
+  "etiqueta": "Administrativo",
+  "area": "administrativo-y-contratacion-estatal",
+  "lead": "El derecho de petición es la herramienta más directa que tiene una persona para obtener una respuesta del Estado. Es un derecho fundamental, es gratuito y no exige abogado. Bien usado, resuelve muchos asuntos sin llegar a un juez. Mal redactado, produce respuestas vagas que no sirven para nada.",
+  "secciones": [
+    {
+      "id": "que-es",
+      "titulo": "Qué es y para qué sirve",
+      "bloques": [
+        "La Constitución reconoce a toda persona el derecho a presentar peticiones respetuosas a las autoridades y a obtener una pronta resolución. La Ley 1755 de 2015 regula cómo se ejerce.",
+        "Con un derecho de petición usted puede, entre otras cosas:",
+        {
+          "lista": [
+            "Pedir que se reconozca un derecho o que se resuelva una situación concreta.",
+            "Solicitar información o copias de documentos.",
+            "Formular una consulta sobre un asunto a cargo de la entidad.",
+            "Presentar una queja, un reclamo o una denuncia.",
+            "Pedir que se preste un servicio."
+          ]
+        },
+        "Toda actuación que una persona inicia ante una autoridad se entiende como ejercicio de este derecho, aunque el escrito no lo diga de forma expresa."
+      ]
+    },
+    {
+      "id": "ante-quien",
+      "titulo": "Ante quién se presenta",
+      "bloques": [
+        "Ante cualquier autoridad: ministerios, alcaldías, gobernaciones, superintendencias, entidades de seguridad social y demás entidades públicas.",
+        "También procede ante ciertos particulares. La ley lo permite frente a organizaciones privadas cuando se trata de garantizar derechos fundamentales, y de manera especial frente a quienes prestan servicios públicos o cumplen funciones públicas, como las empresas de servicios públicos, las entidades de salud, los fondos de pensiones y las cajas de compensación.",
+        "Si la entidad a la que usted escribe no es la competente, debe remitir la petición a la que sí lo es e informarle. No puede simplemente archivarla."
+      ]
+    },
+    {
+      "id": "que-debe-contener",
+      "titulo": "Qué debe contener",
+      "bloques": [
+        "La petición puede presentarse por escrito, de forma verbal o por los canales electrónicos de la entidad. Para que sea útil, conviene que sea escrita y que incluya:",
+        {
+          "lista": [
+            "La entidad a la que se dirige.",
+            "Su nombre completo, su documento de identidad y la dirección física o electrónica donde recibirá la respuesta.",
+            "El objeto de la petición: qué pide, de forma concreta.",
+            "Las razones en que se apoya.",
+            "Los documentos que quiera presentar.",
+            "Su firma, cuando sea el caso."
+          ]
+        },
+        "Una entidad no puede rechazar la petición porque le parezca mal fundamentada o incompleta. Si falta algo necesario para decidir, debe pedírselo.",
+        "El consejo más útil es de redacción: una petición por asunto, con solicitudes numeradas. Una pregunta precisa obliga a una respuesta precisa. Una pregunta general permite una respuesta general."
+      ]
+    },
+    {
+      "id": "terminos",
+      "titulo": "En cuánto tiempo deben responder",
+      "bloques": [
+        "La ley fija los términos, contados en días hábiles desde que la entidad recibe la petición:",
+        {
+          "tabla": {
+            "titulo": "Términos para resolver un derecho de petición, según la Ley 1755 de 2015.",
+            "columnas": [
+              "Tipo de petición",
+              "Término para responder"
+            ],
+            "filas": [
+              [
+                "Regla general",
+                "15 días"
+              ],
+              [
+                "Documentos e información",
+                "10 días"
+              ],
+              [
+                "Consultas sobre materias a cargo de la entidad",
+                "30 días"
+              ]
+            ]
+          }
+        },
+        "Si la entidad no puede responder a tiempo, debe avisarle antes de que venza el término, explicar el motivo y decir cuándo responderá. Ese nuevo plazo no puede pasar del doble del inicial.",
+        "Hay normas especiales con términos distintos para ciertos trámites, por ejemplo en pensiones o en servicios públicos. Por eso conviene verificar la regla que aplica a su caso."
+      ]
+    },
+    {
+      "id": "que-es-una-buena-respuesta",
+      "titulo": "Qué cuenta como respuesta",
+      "bloques": [
+        "Responder no es contestar cualquier cosa. La respuesta debe llegar a tiempo, resolver de fondo lo que se pidió, ser clara y congruente con la solicitud, y ser comunicada a quien la presentó.",
+        "Que la respuesta sea de fondo no significa que sea favorable. La entidad puede negar lo pedido, pero debe explicar por qué. Lo que no puede hacer es guardar silencio, responder con una fórmula que no dice nada o contestar algo distinto de lo que se preguntó."
+      ]
+    },
+    {
+      "id": "si-no-responden",
+      "titulo": "Qué hacer si no responden",
+      "bloques": [
+        "Cuando el término vence sin respuesta, o la respuesta no resuelve lo pedido, se vulnera un derecho fundamental. Hay varios caminos:",
+        {
+          "lista": [
+            "**Acción de tutela:** es la vía más usada. El juez puede ordenar a la entidad que responda de fondo en un plazo corto. Lleve la copia de la petición con la constancia de radicación.",
+            "**Recurso de insistencia:** cuando le niegan información o documentos alegando reserva, puede insistir para que un juez o tribunal administrativo decida si la reserva es válida.",
+            "**Queja disciplinaria:** no responder a tiempo es una falta del funcionario.",
+            "**Silencio administrativo:** en ciertos casos, la falta de respuesta equivale a una decisión que puede demandarse. Sus efectos dependen del tipo de trámite."
+          ]
+        },
+        "La tutela protege el derecho a recibir respuesta. No obliga a la entidad a decir que sí. Si la respuesta es negativa y usted no está de acuerdo, lo que sigue son los recursos o la demanda contra esa decisión.",
+        "Guarde siempre la constancia de radicación con fecha. Sin ella no hay forma de contar el término. Si su asunto es una sanción o un perjuicio causado por una entidad, revise [qué hacer frente a una sanción o un daño del Estado](/situaciones/sancion-o-dano-de-una-entidad-del-estado). El área de [derecho administrativo](/areas/administrativo-y-contratacion-estatal) de la firma redacta peticiones, recursos y tutelas. Puede [escribirnos](/contacto) con los documentos a la mano."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Necesito abogado para presentar un derecho de petición?",
+      "respuesta": "No. Cualquier persona puede presentarlo directamente y sin costo. Un abogado ayuda cuando el asunto es complejo o cuando la respuesta va a servir de base para un recurso o una demanda."
+    },
+    {
+      "pregunta": "¿Puedo presentarlo por correo electrónico?",
+      "respuesta": "Sí. Las entidades deben recibir peticiones por sus canales electrónicos. Conserve el soporte del envío y el número de radicado."
+    },
+    {
+      "pregunta": "¿Los términos son en días hábiles o calendario?",
+      "respuesta": "En días hábiles, contados desde el día siguiente a la recepción de la petición por la entidad."
+    },
+    {
+      "pregunta": "¿Sirve frente a una empresa privada?",
+      "respuesta": "En algunos casos. Procede ante particulares que prestan servicios públicos o cumplen funciones públicas, y ante organizaciones privadas cuando se busca proteger un derecho fundamental."
+    },
+    {
+      "pregunta": "¿Qué hago si me responden con evasivas?",
+      "respuesta": "Una respuesta que no resuelve de fondo equivale a no responder. Puede acudir a la acción de tutela para que un juez ordene una respuesta clara y completa."
+    },
+    {
+      "pregunta": "¿Me pueden cobrar por las copias?",
+      "respuesta": "La petición es gratuita. Las copias pueden tener un costo de reproducción, que no puede superar su valor de referencia en el mercado."
+    }
+  ]
+}

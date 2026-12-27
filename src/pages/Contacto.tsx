@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
-import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import PageHeader from '../components/ui/PageHeader';
 import { Migas } from '../components/seo/Schema';
 import ContactForm from '../components/ui/ContactForm';
-import { FIRMA, whatsappLink } from '../data/firma';
+import { FIRMA, LEGAL_FIRMA, SEDES, whatsappLink } from '../data/firma';
 
 function Canal({ icono, etiqueta, children }: { icono: ReactNode; etiqueta: string; children: ReactNode }) {
   return (
@@ -52,8 +52,13 @@ export default function Contacto() {
                 {FIRMA.correo}
               </a>
             </Canal>
-            <Canal icono={<MapPin className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />} etiqueta="Presencia">
-              Bogotá y Neiva
+            {SEDES.map((sede) => (
+              <Canal key={sede.ciudad} icono={<MapPin className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />} etiqueta={`Sede ${sede.ciudad}`}>
+                {sede.direccion}
+              </Canal>
+            ))}
+            <Canal icono={<Clock className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />} etiqueta="Horario">
+              {LEGAL_FIRMA.horario}
             </Canal>
           </div>
         </div>
