@@ -1,0 +1,63 @@
+/** Datos de la firma. Fuente: su página actual y su Instagram (dic-2026). */
+export const FIRMA = {
+  nombre: 'Bonilla González Abogados',
+  corto: 'Bonilla González',
+  lema: 'Lealtad y contundencia',
+  ciudades: 'Bogotá · Neiva',
+  correo: 'gonzalezbonillaabogados@gmail.com',
+  telefono: '+57 321 839 8730',
+  telefonoHref: 'tel:+573218398730',
+  whatsapp: 'https://wa.me/573218398730',
+  instagram: 'https://www.instagram.com/bg_abogadoss/',
+  tiktok: 'https://www.tiktok.com/@bonillagonzalez8',
+} as const;
+
+/** Enlace de WhatsApp con el mensaje ya escrito. */
+export function whatsappLink(texto: string): string {
+  return `${FIRMA.whatsapp}?text=${encodeURIComponent(texto)}`;
+}
+
+export const NAV = [
+  { to: '/areas', label: 'Áreas' },
+  { to: '/membresias', label: 'Membresías' },
+  { to: '/firma', label: 'La firma' },
+  { to: '/equipo', label: 'Equipo' },
+] as const;
+
+export const CONTACTO_ROUTE = { to: '/contacto', label: 'Cuéntenos su caso' } as const;
+
+/** Respaldo de la firma, tal como lo presenta su página. */
+export const RESPALDO = [
+  { icono: 'formacion', titulo: 'Formación', texto: 'Abogados de la Universidad de los Andes.' },
+  { icono: 'sectores', titulo: 'Experiencia', texto: 'En los sectores público y privado.' },
+  { icono: 'socios', titulo: 'Atención directa', texto: 'Su caso lo atienden los socios de la firma.' },
+  { icono: 'pais', titulo: 'Cobertura', texto: 'Presencia en Bogotá y Neiva, y atención en toda Colombia.' },
+] as const;
+
+export const PARA_QUIEN = [
+  { icono: 'empresa', titulo: 'Su empresa', texto: 'Contratos, relaciones laborales, cartera y trámites ante autoridades.' },
+  { icono: 'familia', titulo: 'Su familia', texto: 'Vivienda, sucesiones, pensiones y decisiones sobre su patrimonio.' },
+  { icono: 'exterior', titulo: 'Colombianos en el exterior', texto: 'Asuntos en Colombia atendidos a distancia, sin que usted tenga que viajar.' },
+] as const;
+
+/** BORRADOR: los tres pasos son de la firma; la frase de cada uno la redactó Axenor. */
+export const PROCESO = [
+  { paso: '01', titulo: 'Escuchar', texto: 'Primero entendemos su situación, sus documentos y lo que usted necesita.' },
+  { paso: '02', titulo: 'Definir la estrategia', texto: 'Le explicamos las opciones, los tiempos y el camino que recomendamos.' },
+  { paso: '03', titulo: 'Acompañar', texto: 'Lo representamos y le informamos el avance en cada etapa.' },
+] as const;
+
+/** Logos que muestra hoy la página de la firma. Antes de publicar, la firma confirma el permiso de cada uno. */
+export const MOSTRAR_CLIENTES = true;
+export interface Cliente {
+  nombre: string;
+  logo: string;
+  /** Sitio del cliente. Sin enlace mientras no se tenga la dirección confirmada. */
+  url?: string;
+}
+export const CLIENTES: Cliente[] = [
+  { nombre: 'Desigual', logo: '/clientes/Desigual.svg' },
+  { nombre: 'Luminar Innovations', logo: '/clientes/Luminar_Innovations.svg', url: 'https://luminarinnovations.com/' },
+  { nombre: 'CECAD', logo: '/clientes/CECAD.svg' },
+  { nombre: 'Axenor Corporations', logo: '/clientes/AXENOR.svg', url: 'https://web.axenorcorporations.com/' },
+];

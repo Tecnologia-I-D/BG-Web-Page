@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "name": "bonilla-gonzalez-abogados",
+  "created_at": "2026-12-27T01:45:35Z",
+  "mode": "C",
+  "mode_rationale": "Sitio de una firma de abogados: mandan el contenido, el contacto, el posicionamiento en buscadores y la carga inmediata. Sin relato de scroll ni 3D.",
+  "stack": {
+    "framework": "vite",
+    "language": "ts",
+    "styling": "tailwind",
+    "three": "none",
+    "notes": "El armazón de la web de Axenor: Vite 8, React 19, react-router 7, Tailwind 4, prerender propio (scripts/prerender.mjs) y Cloudflare Pages Functions."
+  },
+  "art": {
+    "design_source": "DESIGN.md",
+    "brand_source": "../marca/brand-bonilla-gonzalez.md",
+    "grammar": "index-catalog",
+    "preset": null
+  },
+  "mobile_strategy": "crop",
+  "dev": {
+    "command": "npm run dev",
+    "url": "http://127.0.0.1:5180 (o el primer puerto libre; lo imprime npm run dev)"
+  },
+  "phases": {
+    "init": "done",
+    "assets": "done",
+    "build": "pending",
+    "polish": "pending",
+    "audit": "pending"
+  },
+  "docs_checked": []
+}

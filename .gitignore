@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.claude
+.devcontainer
+
+.env
+.env.*
+!.env.example
+
+.vercel
+
+# Cloudflare Wrangler (secrets locales de la Function + caché)
+.dev.vars*
+.wrangler
+
+# web-studio
+.web-studio/plans/
+.web-studio/audit/

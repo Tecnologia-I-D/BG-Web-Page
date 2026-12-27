@@ -1,0 +1,11 @@
+name = "bonilla-gonzalez-web"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# Variables NO secretas del formulario (functions/api/contacto.ts).
+# El secreto RESEND_API_KEY se carga en Cloudflare (Pages > Settings > Variables > Secret), nunca aquí.
+[vars]
+CONTACT_TO_EMAIL = "gonzalezbonillaabogados@gmail.com"
+# Remitente: una dirección de un dominio verificado en Resend. Vacío = el formulario responde "not_configured".
+CONTACT_FROM_EMAIL = ""
+ALLOWED_ORIGIN = "https://bonillagonzalezabogados.com,https://www.bonillagonzalezabogados.com,https://bonilla-gonzalez-web.pages.dev"
