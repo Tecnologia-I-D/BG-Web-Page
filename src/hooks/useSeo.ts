@@ -2,8 +2,9 @@ import { useEffect } from 'react';
 import { SITE, type SeoInput } from '../lib/seo';
 
 /**
- * Reescribe las etiquetas del <head> al navegar en el cliente. La carga inicial
- * ya llega correcta: el build prerenderiza cada ruta con los mismos datos.
+ * Reescribe las etiquetas del <head> al navegar en el cliente (título,
+ * descripción, canónica, robots y las de compartir). La carga inicial ya llega
+ * correcta: el build prerenderiza cada ruta con los mismos datos.
  */
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
@@ -15,7 +16,9 @@ function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   el.setAttribute('content', content);
 }
 
-export function useSeo({ title, description, path, noindex = false }: SeoInput): void {
+export function useSeo({ title, description, path, noindex = false, image }: SeoInput): void {
+  const { path: imagePath, alt: imageAlt } = image;
+
   useEffect(() => {
     const url = SITE + path;
     document.title = title;
@@ -24,8 +27,11 @@ export function useSeo({ title, description, path, noindex = false }: SeoInput):
     upsertMeta('property', 'og:title', title);
     upsertMeta('property', 'og:description', description);
     upsertMeta('property', 'og:url', url);
+    upsertMeta('property', 'og:image', SITE + imagePath);
+    upsertMeta('property', 'og:image:alt', imageAlt);
     upsertMeta('name', 'twitter:title', title);
     upsertMeta('name', 'twitter:description', description);
+    upsertMeta('name', 'twitter:image', SITE + imagePath);
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (noindex) {
@@ -38,5 +44,5 @@ export function useSeo({ title, description, path, noindex = false }: SeoInput):
       }
       canonical.href = url;
     }
-  }, [title, description, path, noindex]);
+  }, [title, description, path, noindex, imagePath, imageAlt]);
 }

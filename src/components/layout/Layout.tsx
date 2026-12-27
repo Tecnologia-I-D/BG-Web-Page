@@ -5,6 +5,7 @@ import Footer from '../ui/Footer';
 import WhatsAppButton from '../ui/WhatsAppButton';
 import ScrollManager from './ScrollManager';
 import RouteSeo from '../seo/RouteSeo';
+import { SchemaFirma } from '../seo/Schema';
 
 export default function Layout() {
   return (
@@ -15,6 +16,7 @@ export default function Layout() {
       >
         Saltar al contenido
       </a>
+      <SchemaFirma />
       <ScrollManager />
       <Navbar />
       <main id="main-content" tabIndex={-1} className="flex-1">

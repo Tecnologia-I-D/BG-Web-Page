@@ -1,13 +1,24 @@
 /**
  * Metadatos por ruta. Fuente única para RouteSeo (cliente) y para
- * scripts/prerender.mjs (build).
+ * scripts/prerender.mjs (build): título, descripción, URL canónica e imagen al compartir.
  */
 import { findArea } from '../data/areas';
 import { findMembresia } from '../data/membresias';
 import { normalizePath } from './routes';
 
-export const SITE = 'https://bonillagonzalezabogados.com';
-const MARCA = 'Bonilla González Abogados';
+/**
+ * Dirección pública del sitio. Hoy es la de Cloudflare Pages; cuando se conecte
+ * el dominio de la firma, cambie SOLO esta línea: de aquí salen las URL
+ * canónicas, las de las imágenes al compartir, el sitemap, robots.txt y llms.txt.
+ */
+export const SITE = 'https://bonilla-gonzalez-web.pages.dev';
+export const MARCA = 'Bonilla González Abogados';
+
+/** Imagen de 1.200 x 630 (og:image y twitter:image). Se generan con scripts/og.py. */
+export interface ShareImage {
+  path: string;
+  alt: string;
+}
 
 export interface SeoInput {
   title: string;
@@ -15,9 +26,15 @@ export interface SeoInput {
   /** Ruta canónica, empezando por '/'. */
   path: string;
   noindex?: boolean;
+  image: ShareImage;
 }
 
-const FIJAS: Record<string, { title: string; description: string }> = {
+const IMAGEN_INICIO: ShareImage = {
+  path: '/og/inicio.jpg',
+  alt: 'Los socios fundadores de Bonilla González Abogados. Lealtad y contundencia.',
+};
+
+const FIJAS: Record<string, { title: string; description: string; image?: ShareImage }> = {
   '/': {
     title: `${MARCA} · Lealtad y contundencia`,
     description:
@@ -27,11 +44,13 @@ const FIJAS: Record<string, { title: string; description: string }> = {
     title: `Áreas de práctica · ${MARCA}`,
     description:
       'Penal, administrativo y contratación estatal, comercial, familia, laboral y seguridad social, y civil. Conozca en qué lo acompaña la firma.',
+    image: { path: '/og/areas.jpg', alt: `Áreas de práctica de ${MARCA}.` },
   },
   '/membresias': {
     title: `Membresías BG · ${MARCA}`,
     description:
       'BG Corporativo, BG Familiar y BG Personal: membresías mensuales para consultar con un abogado antes de decidir.',
+    image: { path: '/og/membresias.jpg', alt: `Membresías BG de ${MARCA}: consulte antes de decidir.` },
   },
   '/firma': {
     title: `La firma · ${MARCA}`,
@@ -51,7 +70,7 @@ const FIJAS: Record<string, { title: string; description: string }> = {
 export function routeSeo(pathname: string): SeoInput {
   const path = normalizePath(pathname);
   const fija = FIJAS[path];
-  if (fija) return { ...fija, path };
+  if (fija) return { image: IMAGEN_INICIO, ...fija, path };
 
   const [, seccion, slug] = path.split('/');
   if (seccion === 'areas') {
@@ -61,6 +80,7 @@ export function routeSeo(pathname: string): SeoInput {
         title: `${area.nombre} · ${MARCA}`,
         description: `${area.resumen} ${area.asuntos.slice(0, 3).join(', ')} y más. Bogotá, Neiva y toda Colombia.`,
         path,
+        image: { path: `/og/area-${area.slug}.jpg`, alt: `${area.nombre}: ${area.resumen}` },
       };
     }
   }
@@ -71,6 +91,7 @@ export function routeSeo(pathname: string): SeoInput {
         title: `${membresia.nombre} · Membresías ${MARCA}`,
         description: `${membresia.para}: ${membresia.precio} al mes. ${membresia.resumen}`,
         path,
+        image: { path: `/og/membresia-${membresia.slug}.jpg`, alt: `${membresia.nombre}: ${membresia.precio} al mes.` },
       };
     }
   }
@@ -79,5 +100,6 @@ export function routeSeo(pathname: string): SeoInput {
     description: 'La página que busca no existe o cambió de dirección.',
     path: '/404',
     noindex: true,
+    image: IMAGEN_INICIO,
   };
 }

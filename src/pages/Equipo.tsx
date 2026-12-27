@@ -3,6 +3,7 @@ import TeamCard from '../components/ui/TeamCard';
 import SectionHeading from '../components/ui/SectionHeading';
 import AreaCard from '../components/ui/AreaCard';
 import CTABanner from '../components/ui/CTABanner';
+import { SchemaEquipo } from '../components/seo/Schema';
 import { AREAS } from '../data/areas';
 import { EQUIPO } from '../data/equipo';
 import { useReveal } from '../hooks/useReveal';
@@ -13,6 +14,7 @@ export default function Equipo() {
 
   return (
     <>
+      <SchemaEquipo />
       <PageHeader
         kicker="Equipo"
         title="Quién lo atiende"

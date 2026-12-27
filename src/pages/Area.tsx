@@ -7,6 +7,7 @@ import AsuntoCard from '../components/ui/AsuntoCard';
 import Boton from '../components/ui/Boton';
 import CTABanner from '../components/ui/CTABanner';
 import NotFound from './NotFound';
+import { SchemaArea } from '../components/seo/Schema';
 import { AREAS, findArea } from '../data/areas';
 import { findAbogado } from '../data/equipo';
 import { CONTACTO_ROUTE, whatsappLink } from '../data/firma';
@@ -26,6 +27,7 @@ export default function AreaPage() {
 
   return (
     <>
+      <SchemaArea area={area} />
       <PageHeader kicker="Área de práctica" title={area.nombre} subtitle={area.resumen} intro={area.intro} grabado={area.grabado}>
         <Boton to={`${CONTACTO_ROUTE.to}?tema=${encodeURIComponent(area.nombre)}`}>{CONTACTO_ROUTE.label}</Boton>
         <Boton href={whatsappLink(mensaje)} variante="claro">

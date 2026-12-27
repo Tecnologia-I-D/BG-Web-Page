@@ -6,6 +6,7 @@ import AsuntoCard from '../components/ui/AsuntoCard';
 import Boton from '../components/ui/Boton';
 import CTABanner from '../components/ui/CTABanner';
 import NotFound from './NotFound';
+import { SchemaMembresia } from '../components/seo/Schema';
 import type { GrabadoId } from '../components/ui/Grabado';
 import { MEMBRESIAS, findMembresia } from '../data/membresias';
 import { CONTACTO_ROUTE, whatsappLink } from '../data/firma';
@@ -37,6 +38,7 @@ export default function MembresiaPage() {
 
   return (
     <>
+      <SchemaMembresia membresia={membresia} />
       <PageHeader
         kicker={`Membresía · ${membresia.para}`}
         title={membresia.nombre}

@@ -1,4 +1,5 @@
 import PageHeader from '../components/ui/PageHeader';
+import { Migas } from '../components/seo/Schema';
 import SectionHeading from '../components/ui/SectionHeading';
 import PlanCard from '../components/ui/PlanCard';
 import InfoCard from '../components/ui/InfoCard';
@@ -14,6 +15,7 @@ export default function Membresias() {
 
   return (
     <>
+      <Migas items={[{ nombre: 'Membresías', path: '/membresias' }]} />
       <PageHeader
         kicker="Membresías BG"
         title="Consulte antes de decidir"

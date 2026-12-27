@@ -1,9 +1,9 @@
 /**
  * Prerender (SSG) post-build. Toma dist/index.html (build del cliente) como
  * plantilla y, por cada página (src/lib/routes.ts), escribe un HTML con su
- * propio <title>, description, canonical, og/twitter y el contenido ya
+ * propio <title>, description, canonical, og/twitter (con su imagen) y el contenido ya
  * renderizado dentro de #root, que React hidrata después (src/main.tsx).
- * También escribe dist/sitemap.xml con las mismas URL.
+ * También escribe dist/sitemap.xml, dist/robots.txt y dist/llms.txt.
  *
  * Lo ejecuta `npm run build` tras compilar src/entry-server.tsx a dist-ssr/.
  * No es repetible sobre el mismo dist/: index.html ya no es plantilla.
@@ -16,7 +16,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const ssrDir = join(root, 'dist-ssr');
 
-const { render, pages, SITE } = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href);
+const { render, pages, SITE, llmsTxt } = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href);
 
 const template = readFileSync(join(dist, 'index.html'), 'utf8');
 
@@ -37,6 +37,10 @@ function setMeta(html, attr, key, value) {
   return replaceOne(html, pattern, (_, open, close) => open + escapeAttr(value) + close, `${attr}=${key}`);
 }
 
+/** La foto de portada es lo primero que se ve en el inicio: se precarga solo ahí. */
+const PRELOAD_INICIO =
+  '<link rel="preload" as="image" href="/img/hero-socios-1536.webp" imagesrcset="/img/hero-socios-768.webp 768w, /img/hero-socios-1536.webp 1536w" imagesizes="100vw" fetchpriority="high" />';
+
 function buildPage({ html, seo }) {
   const url = SITE + seo.path;
   let page = template;
@@ -47,6 +51,9 @@ function buildPage({ html, seo }) {
   page = setMeta(page, 'property', 'og:description', seo.description);
   page = setMeta(page, 'name', 'twitter:title', seo.title);
   page = setMeta(page, 'name', 'twitter:description', seo.description);
+  page = setMeta(page, 'property', 'og:image', SITE + seo.image.path);
+  page = setMeta(page, 'property', 'og:image:alt', seo.image.alt);
+  page = setMeta(page, 'name', 'twitter:image', SITE + seo.image.path);
   if (seo.noindex) {
     page = replaceOne(page, /\s*<link rel="canonical" href="[^"]*"\s*\/?>/, '', 'canonical');
     page = replaceOne(page, /\s*<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/, '', 'og:url');
@@ -54,7 +61,10 @@ function buildPage({ html, seo }) {
     page = replaceOne(page, /<link rel="canonical" href="[^"]*"\s*\/?>/, () => `<link rel="canonical" href="${escapeAttr(url)}" />`, 'canonical');
     page = setMeta(page, 'property', 'og:url', url);
   }
-  return replaceOne(page, /<div id="root"><\/div>/, () => `<div id="root">${html}</div>`, 'div#root');
+  if (seo.path === '/') page = replaceOne(page, /<\/head>/, () => `  ${PRELOAD_INICIO}\n  </head>`, '</head>');
+  page = replaceOne(page, /<div id="root"><\/div>/, () => `<div id="root">${html}</div>`, 'div#root');
+  // index.html escribe las URL absolutas con el marcador __SITIO__: aquí toma la dirección real.
+  return page.replaceAll('__SITIO__', SITE);
 }
 
 for (const { url, file } of pages) {
@@ -76,5 +86,10 @@ const sitemap =
   '\n</urlset>\n';
 writeFileSync(join(dist, 'sitemap.xml'), sitemap);
 console.log(`prerender: sitemap.xml con ${pages.length - 1} URL`);
+
+// robots.txt (plantilla en public/, con el marcador __SITIO__) y llms.txt (desde los datos del sitio).
+writeFileSync(join(dist, 'robots.txt'), readFileSync(join(root, 'public', 'robots.txt'), 'utf8').replaceAll('__SITIO__', SITE));
+writeFileSync(join(dist, 'llms.txt'), llmsTxt());
+console.log('prerender: robots.txt y llms.txt');
 
 rmSync(ssrDir, { recursive: true, force: true });

@@ -1,4 +1,5 @@
 import PageHeader from '../components/ui/PageHeader';
+import { Migas } from '../components/seo/Schema';
 import SectionHeading from '../components/ui/SectionHeading';
 import AreaCard from '../components/ui/AreaCard';
 import InfoCard from '../components/ui/InfoCard';
@@ -15,6 +16,7 @@ export default function Areas() {
 
   return (
     <>
+      <Migas items={[{ nombre: 'Áreas de práctica', path: '/areas' }]} />
       <PageHeader
         kicker="Bonilla González Abogados"
         title="Áreas de práctica"

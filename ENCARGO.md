@@ -37,6 +37,13 @@ npm run preview    # sirve dist/ en http://localhost:4180
 - En el equipo de Tomás los puertos 5173 y 5180 dan `EACCES` (bloque reservado por Windows). Por eso `npm run dev` corre `scripts/dev.mjs`, que prueba varios puertos y arranca en el primero que abra. `npm run preview` puede fallar igual: use `npx vite preview --port <el que funcionó>`.
 - Pendiente de la sesión principal (no lo haga aquí): retratos del equipo generados en Gemini Web, cada socio al frente y el logo de la firma en la pared de un despacho, como los de Axenor.
 
+## SEO y compartir (26-dic, ya aplicado; réplica de lo que hace la web de Axenor)
+- **Dirección del sitio:** una sola constante, `SITE` en `src/lib/seo.ts`. Hoy es `https://bonilla-gonzalez-web.pages.dev`. Cuando se conecte el dominio de la firma se cambia SOLO ahí: de ella salen las URL canónicas, las imágenes al compartir, el sitemap, `robots.txt`, `llms.txt` y los datos estructurados. Ese día también se quita el `X-Robots-Tag: noindex` de `public/_headers` y se añaden a `public/_redirects` las redirecciones 301 de las URL de la página anterior.
+- **Imagen al compartir por página** (`og:image`, 1.200 x 630): `public/og/`. Se regeneran con `python scripts/og.py` (necesita Playwright) si cambian nombres, precios o grabados.
+- **Datos estructurados** (`src/components/seo/Schema.tsx`): la firma y el sitio en todas las páginas, cada área como servicio, cada membresía como oferta con su precio, los socios como personas y las migas. Salen de `src/data/`, no se escriben a mano.
+- **`robots.txt`** (plantilla en `public/`), **`sitemap.xml`** y **`llms.txt`** los escribe `scripts/prerender.mjs` en cada build.
+- `public/og.jpg` ya no se usa: puede borrarse.
+
 ## Tareas, en orden
 Deje el avance en `AVANCE.md` (qué hizo, qué comprobó y cómo, qué quedó pendiente) y las capturas en `docs/capturas/`. Después de cada bloque, `npm run build` debe seguir pasando.
 

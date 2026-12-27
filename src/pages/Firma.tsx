@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin } from 'lucide-react';
 import PageHeader from '../components/ui/PageHeader';
+import { Migas } from '../components/seo/Schema';
 import SectionHeading from '../components/ui/SectionHeading';
 import InfoCard from '../components/ui/InfoCard';
 import Icono from '../components/ui/Iconos';
@@ -22,6 +23,7 @@ export default function Firma() {
 
   return (
     <>
+      <Migas items={[{ nombre: 'La firma', path: '/firma' }]} />
       <PageHeader
         kicker="La firma"
         title="Lealtad y contundencia"

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import PageHeader from '../components/ui/PageHeader';
+import { Migas } from '../components/seo/Schema';
 import ContactForm from '../components/ui/ContactForm';
 import { FIRMA, whatsappLink } from '../data/firma';
 
@@ -19,6 +20,7 @@ function Canal({ icono, etiqueta, children }: { icono: ReactNode; etiqueta: stri
 export default function Contacto() {
   return (
     <>
+      <Migas items={[{ nombre: 'Contacto', path: '/contacto' }]} />
       <PageHeader
         kicker="Contacto"
         title="Cuéntenos su caso"
