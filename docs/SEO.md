@@ -39,3 +39,8 @@ En Search Console, rendimiento de los últimos tres meses:
 - Nunca se cambia una dirección sin dejar su redirección 301.
 - No se publican cifras, plazos ni resultados sin que un socio lo apruebe.
 - Los textos van sin guiones y de usted, como el resto del sitio.
+
+## Títulos y descripciones
+
+- **Título:** como máximo 60 caracteres con la marca incluida. `conMarca()` (en `src/lib/seo.ts`) añade «· Bonilla González Abogados»; si no cabe, «· Bonilla González»; si tampoco, deja el título solo. Lo que se busca va siempre primero.
+- **Descripción:** entre 110 y 160 caracteres. Más corta desaprovecha el espacio; más larga, el buscador la corta.

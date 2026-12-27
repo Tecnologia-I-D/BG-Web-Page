@@ -35,7 +35,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Me llegó una citación de la Fiscalía',
     titulo: '¿Le llegó una citación de la Fiscalía?',
     metaTitle: '¿Le llegó una citación de la Fiscalía? Qué hacer',
-    descripcion: 'Qué significa una citación de la Fiscalía, qué revisar antes de presentarse y por qué conviene ir con un abogado penalista. Atención en Bogotá, Neiva y toda Colombia.',
+    descripcion: 'Qué significa una citación de la Fiscalía, qué revisar antes de presentarse y por qué conviene ir con un abogado penalista. Atención en Bogotá y Neiva.',
     intro: 'Una citación no significa que usted esté acusado. Puede ser llamado como testigo, como denunciante o como persona investigada, y lo que corresponde hacer cambia en cada caso.',
     pasos: [
       'Lea la citación completa: quién lo cita, para qué diligencia, en qué fecha y en qué calidad.',
@@ -60,7 +60,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Me despidieron',
     titulo: '¿Lo despidieron o le terminaron el contrato?',
     metaTitle: '¿Lo despidieron? Qué hacer y qué puede reclamar',
-    descripcion: 'Qué documentos pedir y guardar cuando termina un contrato de trabajo, qué revisar en la liquidación y cuándo consultar a un abogado laboral. Bogotá, Neiva y toda Colombia.',
+    descripcion: 'Qué documentos pedir y guardar cuando termina un contrato de trabajo, qué revisar en la liquidación y cuándo consultar a un abogado laboral.',
     intro: 'Cuando un contrato de trabajo termina, la empresa debe pagar una liquidación y, según la causa, puede deber además una indemnización. Lo que usted firme en esos días pesa después.',
     pasos: [
       'Pida por escrito la carta de terminación, con la causa que invoca la empresa.',
@@ -85,7 +85,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Me voy a divorciar o a separar',
     titulo: '¿Está pensando en divorciarse o en separarse?',
     metaTitle: 'Divorcio o separación: por dónde empezar',
-    descripcion: 'Qué se decide en un divorcio o una separación, cuándo se tramita en notaría y cuándo ante un juez, y qué documentos reunir. Abogados de familia en Bogotá y Neiva.',
+    descripcion: 'Qué se decide en un divorcio o una separación, cuándo se tramita en notaría y cuándo ante un juez, y qué documentos reunir. Abogados en Bogotá y Neiva.',
     intro: 'Un divorcio o una separación no es solo terminar el vínculo. También hay que decidir sobre los hijos, si los hay, y sobre los bienes que la pareja adquirió.',
     pasos: [
       'Identifique en qué están de acuerdo y en qué no: de eso depende el camino.',
@@ -160,7 +160,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Una entidad del Estado me sancionó o me causó un daño',
     titulo: '¿Una entidad del Estado lo sancionó o le causó un daño?',
     metaTitle: '¿Una entidad del Estado lo sancionó o le causó un daño?',
-    descripcion: 'Qué hacer frente a una sanción, una decisión o un daño causado por una entidad pública: recursos, peticiones y demandas. Abogados administrativistas en Bogotá y Neiva.',
+    descripcion: 'Qué hacer frente a una sanción, una decisión o un daño causado por una entidad pública: recursos, peticiones y demandas. Abogados en Bogotá y Neiva.',
     intro: 'Las decisiones de las entidades públicas se pueden discutir, primero ante la misma entidad y después ante un juez. Los daños que causa el Estado también se pueden reclamar. En los dos casos el tiempo cuenta.',
     pasos: [
       'Anote la fecha en que le notificaron la decisión o en que ocurrió el daño.',
@@ -237,7 +237,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Me negaron la pensión',
     titulo: '¿Le negaron la pensión o no aparecen sus semanas cotizadas?',
     metaTitle: '¿Le negaron la pensión? Qué revisar y qué hacer',
-    descripcion: 'Qué hacer si le negaron la pensión, si faltan semanas en su historia laboral o si no está de acuerdo con el valor reconocido. Abogados laborales en Bogotá y Neiva.',
+    descripcion: 'Qué hacer si le negaron la pensión, si faltan semanas en su historia laboral o si no está de acuerdo con el valor reconocido. Abogados en Bogotá y Neiva.',
     intro: 'Muchas pensiones se niegan o se reconocen por menos de lo debido por errores en la historia laboral: semanas que no aparecen, empleadores que no pagaron los aportes o datos mal registrados. Casi siempre se puede corregir, pero hay que demostrarlo.',
     pasos: [
       'Pida su historia laboral actualizada y compárela con los lugares y las fechas en que trabajó.',
@@ -263,7 +263,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Voy a crear una empresa',
     titulo: '¿Va a crear una empresa o a recibir un socio?',
     metaTitle: '¿Va a crear una empresa o a recibir un socio?',
-    descripcion: 'Qué conviene acordar antes de constituir una sociedad o de recibir un socio: aportes, administración, utilidades y salidas. Abogados comerciales en Bogotá y Neiva.',
+    descripcion: 'Qué conviene acordar antes de constituir una sociedad o de recibir un socio: aportes, administración, utilidades y salidas. Abogados en Bogotá y Neiva.',
     intro: 'Constituir una sociedad es un trámite sencillo. Lo que requiere cuidado es lo que se pacta: quién decide, cómo se reparte y qué pasa cuando alguien quiere salir. Esas reglas se escriben mejor antes de que exista un desacuerdo.',
     pasos: [
       'Defina con sus socios qué aporta cada uno y qué porcentaje recibe.',
@@ -341,7 +341,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Licitación o contrato con el Estado',
     titulo: '¿Va a participar en una licitación o tiene un contrato con el Estado?',
     metaTitle: 'Licitaciones y contratos con el Estado: qué cuidar',
-    descripcion: 'Qué revisar antes de presentarse a una licitación y qué hacer ante un incumplimiento, una multa o la liquidación de un contrato estatal. Bogotá, Neiva y Colombia.',
+    descripcion: 'Qué revisar antes de presentarse a una licitación y qué hacer ante un incumplimiento, una multa o la liquidación de un contrato estatal. Bogotá y Neiva.',
     intro: 'Contratar con el Estado tiene reglas estrictas y plazos cortos. Un requisito mal acreditado deja por fuera una buena oferta, y un hecho no documentado durante la ejecución se convierte en un costo que nadie reconoce.',
     pasos: [
       'Lea el pliego completo y formule por escrito, dentro del plazo, las observaciones que tenga.',
@@ -367,7 +367,7 @@ export const SITUACIONES: Situacion[] = [
     nombre: 'Sufrí un accidente o un daño',
     titulo: '¿Sufrió un accidente o un daño y quiere reclamar?',
     metaTitle: '¿Sufrió un accidente o un daño? Cómo reclamar',
-    descripcion: 'Qué hacer para reclamar por un accidente o un daño: pruebas que conviene reunir, a quién reclamar y cuándo consultar a un abogado. Bogotá, Neiva y toda Colombia.',
+    descripcion: 'Qué hacer para reclamar por un accidente o un daño: pruebas que conviene reunir, a quién reclamar y cuándo consultar a un abogado. Bogotá y Neiva.',
     intro: 'Quien causa un daño debe repararlo. Para reclamar hay que demostrar tres cosas: el daño, la conducta de quien lo causó y la relación entre ambos. Las pruebas de los primeros días son las más valiosas.',
     pasos: [
       'Reúna las pruebas del hecho: fotos, videos, informes de las autoridades y datos de testigos.',
