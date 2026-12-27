@@ -8,9 +8,9 @@ import { StaticRouter } from 'react-router-dom';
 import Root from './Root';
 import { ALL_PATHS } from './lib/routes';
 import { SITE, routeSeo, type SeoInput } from './lib/seo';
-import { llmsTxt } from './lib/llms';
+import { llmsFullTxt, llmsTxt } from './lib/llms';
 
-export { SITE, llmsTxt };
+export { SITE, llmsFullTxt, llmsTxt };
 
 /** URL a prerenderizar -> archivo en dist/. */
 export interface PrerenderPage {

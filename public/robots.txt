@@ -19,3 +19,4 @@ Sitemap: __SITIO__/sitemap.xml
 
 # Resumen del sitio para motores de IA
 # __SITIO__/llms.txt
+# __SITIO__/llms-full.txt

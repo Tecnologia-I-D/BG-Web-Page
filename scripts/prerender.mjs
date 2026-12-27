@@ -3,7 +3,7 @@
  * plantilla y, por cada página (src/lib/routes.ts), escribe un HTML con su
  * propio <title>, description, canonical, og/twitter (con su imagen) y el contenido ya
  * renderizado dentro de #root, que React hidrata después (src/main.tsx).
- * También escribe dist/sitemap.xml, dist/robots.txt y dist/llms.txt.
+ * También escribe dist/sitemap.xml, dist/robots.txt, dist/llms.txt y dist/llms-full.txt.
  *
  * Lo ejecuta `npm run build` tras compilar src/entry-server.tsx a dist-ssr/.
  * No es repetible sobre el mismo dist/: index.html ya no es plantilla.
@@ -16,7 +16,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const ssrDir = join(root, 'dist-ssr');
 
-const { render, pages, SITE, llmsTxt } = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href);
+const { render, pages, SITE, llmsTxt, llmsFullTxt } = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href);
 
 const template = readFileSync(join(dist, 'index.html'), 'utf8');
 
@@ -90,6 +90,7 @@ console.log(`prerender: sitemap.xml con ${pages.length - 1} URL`);
 // robots.txt (plantilla en public/, con el marcador __SITIO__) y llms.txt (desde los datos del sitio).
 writeFileSync(join(dist, 'robots.txt'), readFileSync(join(root, 'public', 'robots.txt'), 'utf8').replaceAll('__SITIO__', SITE));
 writeFileSync(join(dist, 'llms.txt'), llmsTxt());
-console.log('prerender: robots.txt y llms.txt');
+writeFileSync(join(dist, 'llms-full.txt'), llmsFullTxt());
+console.log('prerender: robots.txt, llms.txt y llms-full.txt');
 
 rmSync(ssrDir, { recursive: true, force: true });
