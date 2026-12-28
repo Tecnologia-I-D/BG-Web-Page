@@ -59,7 +59,7 @@ const FIJAS: Record<string, { title: string; description: string; image?: ShareI
   '/': {
     title: conMarca(`Abogados en Bogotá y Neiva`),
     description:
-      'Firma de abogados en Bogotá y Neiva. Seis áreas de práctica, membresías mensuales y atención directa de los socios en toda Colombia.',
+      'Firma de abogados en Bogotá y Neiva. Seis áreas de práctica, membresías mensuales y atención directa de quien lidera cada área, en toda Colombia.',
   },
   '/areas': {
     title: conMarca(`Áreas de práctica en Bogotá y Neiva`),
@@ -80,7 +80,7 @@ const FIJAS: Record<string, { title: string; description: string; image?: ShareI
   },
   '/equipo': {
     title: conMarca(`Abogados de la firma`),
-    description: 'Conozca a los socios de Bonilla González Abogados que atienden su caso: su formación, las áreas a su cargo y cómo escribirles.',
+    description: 'Conozca a los abogados de Bonilla González que atienden su caso: su formación, las áreas a su cargo y cómo escribirles directamente.',
   },
   '/blog': {
     title: conMarca(`Blog jurídico: derecho explicado sin rodeos`),

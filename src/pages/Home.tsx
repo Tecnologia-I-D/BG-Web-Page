@@ -4,7 +4,7 @@ import SectionHeading from '../components/ui/SectionHeading';
 import AreaCard from '../components/ui/AreaCard';
 import PlanCard from '../components/ui/PlanCard';
 import InfoCard from '../components/ui/InfoCard';
-import TeamCard from '../components/ui/TeamCard';
+import TeamCard, { claseDeTarjeta } from '../components/ui/TeamCard';
 import Clientes from '../components/ui/Clientes';
 import CTABanner from '../components/ui/CTABanner';
 import Boton from '../components/ui/Boton';
@@ -121,7 +121,7 @@ export default function Home() {
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-noche/75">
                 Bonilla González Abogados tiene presencia en Bogotá y Neiva y atiende asuntos en toda Colombia. Cada
-                caso lo llevan los socios, de principio a fin.
+                caso lo lleva quien lidera el área, de principio a fin.
               </p>
               <Link to="/firma" className="trazo mt-6 inline-block font-bold text-bronce">
                 Conocer la firma
@@ -141,10 +141,16 @@ export default function Home() {
       {/* Equipo */}
       <section className="relative bg-arena py-24">
         <div className="mx-auto max-w-6xl px-6">
-          <SectionHeading kicker="Equipo" title="Quién lo atiende." subtitle="Los socios fundadores llevan su caso directamente." />
-          <div ref={equipo.ref} className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2">
+          <SectionHeading kicker="Equipo" title="Quién lo atiende." subtitle="Quien lidera el área lleva su caso directamente." />
+          <div ref={equipo.ref} className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2 lg:max-w-none lg:grid-cols-3">
             {EQUIPO.map((abogado, index) => (
-              <TeamCard key={abogado.slug} abogado={abogado} visible={equipo.visible} delay={index * 120} />
+              <TeamCard
+                key={abogado.slug}
+                abogado={abogado}
+                visible={equipo.visible}
+                delay={index * 120}
+                className={claseDeTarjeta(index, EQUIPO.length)}
+              />
             ))}
           </div>
           <div className="mt-12 text-center">
