@@ -9,6 +9,17 @@ interface TeamCardProps {
   abogado: Abogado;
   visible: boolean;
   delay: number;
+  /** Clases extra para colocar la tarjeta en la cuadrícula. */
+  className?: string;
+}
+
+/**
+ * En la cuadrícula de dos columnas (tabletas), una última tarjeta que queda sola
+ * se centra en vez de irse a la izquierda.
+ */
+export function claseDeTarjeta(index: number, total: number): string {
+  const quedaSola = total % 2 === 1 && index === total - 1;
+  return quedaSola ? 'md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-[calc(50%-1rem)]' : '';
 }
 
 /**
@@ -18,13 +29,13 @@ interface TeamCardProps {
  * de la tarjeta la voltea para leer el perfil, y otro la devuelve. En pantallas táctiles la foto va siempre en color.
  * Las dos caras viven en el DOM; la que no se ve queda inerte.
  */
-export default function TeamCard({ abogado, visible, delay }: TeamCardProps) {
+export default function TeamCard({ abogado, visible, delay, className = '' }: TeamCardProps) {
   const [flipped, setFlipped] = useState(false);
   const areas = AREAS.filter((area) => area.lidera === abogado.slug);
 
   return (
     <div
-      className={`group perspective aspect-[4/5] transition-all duration-700 ease-out motion-reduce:transition-none ${
+      className={`group perspective aspect-[4/5] transition-all duration-700 ease-out motion-reduce:transition-none ${className} ${
         visible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100'
       }`}
       style={{ transitionDelay: `${delay}ms` }}

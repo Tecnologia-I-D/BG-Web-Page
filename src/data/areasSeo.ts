@@ -28,7 +28,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   penal: {
     busqueda: 'Abogados penalistas en Bogotá y Neiva',
     descripcion:
-      'Abogados penalistas en Bogotá y Neiva: defensa técnica y representación de víctimas, desde la denuncia o la primera citación hasta el final del proceso. Atención directa de los socios.',
+      'Abogados penalistas en Bogotá y Neiva: defensa técnica y representación de víctimas, desde la denuncia o la primera citación hasta el final del proceso.',
     paraQuien: [
       'Personas citadas por la Fiscalía o vinculadas a una investigación.',
       'Víctimas de un delito que quieren denunciar y ser representadas en el proceso.',
@@ -67,7 +67,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   'administrativo-y-contratacion-estatal': {
     busqueda: 'Abogados en derecho administrativo y contratación estatal',
     descripcion:
-      'Abogados en derecho administrativo y contratación estatal en Bogotá y Neiva: licitaciones, controversias contractuales, reparación directa, nulidad y restablecimiento y procesos sancionatorios.',
+      'Abogados en derecho administrativo y contratación estatal en Bogotá y Neiva: licitaciones, controversias contractuales, reparación directa y sanciones.',
     paraQuien: [
       'Empresas que participan en licitaciones o ejecutan contratos con el Estado.',
       'Personas o empresas sancionadas por una entidad pública.',
@@ -104,7 +104,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   comercial: {
     busqueda: 'Abogados de derecho comercial en Bogotá y Neiva',
     descripcion:
-      'Abogados de derecho comercial en Bogotá y Neiva: constitución de sociedades, acuerdos de accionistas, contratos, cobro de cartera y conflictos entre socios. Atención directa de los socios.',
+      'Abogados de derecho comercial en Bogotá y Neiva: constitución de sociedades, acuerdos de accionistas, contratos, cobro de cartera y conflictos entre socios.',
     paraQuien: [
       'Emprendedores que van a constituir una sociedad o a recibir un socio.',
       'Empresas que necesitan redactar, revisar o hacer cumplir un contrato.',
@@ -141,7 +141,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   familia: {
     busqueda: 'Abogados de familia en Bogotá y Neiva',
     descripcion:
-      'Abogados de familia en Bogotá y Neiva: divorcios, custodia, alimentos y visitas, unión marital de hecho, liquidación de sociedad conyugal y sucesiones. Atención con reserva.',
+      'Abogados de familia en Bogotá y Neiva: divorcios, custodia, alimentos y visitas, unión marital de hecho, sociedad conyugal y sucesiones. Con reserva.',
     paraQuien: [
       'Parejas que van a divorciarse o a separarse y deben decidir sobre hijos y bienes.',
       'Padres y madres que necesitan fijar o modificar alimentos, custodia o visitas.',
@@ -179,7 +179,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   'laboral-y-seguridad-social': {
     busqueda: 'Abogados laborales en Bogotá y Neiva',
     descripcion:
-      'Abogados laborales en Bogotá y Neiva para trabajadores y empleadores: contratos, despidos e indemnizaciones, salarios y prestaciones, pensiones y litigios laborales.',
+      'Abogados laborales en Bogotá y Neiva para trabajadores y empleadores: contratos, despidos e indemnizaciones, salarios, prestaciones y pensiones.',
     paraQuien: [
       'Trabajadores despedidos o con salarios y prestaciones pendientes.',
       'Empleadores que quieren contratar, sancionar o terminar un contrato sin exponerse a una demanda.',
@@ -215,7 +215,7 @@ export const AREA_SEO: Record<string, AreaSeo> = {
   civil: {
     busqueda: 'Abogados civiles en Bogotá y Neiva',
     descripcion:
-      'Abogados civiles en Bogotá y Neiva: contratos, responsabilidad civil, arrendamientos, cobro de obligaciones, propiedad y compraventa de inmuebles. Atención directa de los socios.',
+      'Abogados civiles en Bogotá y Neiva: contratos, responsabilidad civil, arrendamientos, cobro de deudas y compraventa de inmuebles. Atienden los socios.',
     paraQuien: [
       'Personas que van a firmar o a hacer cumplir un contrato.',
       'Propietarios y arrendatarios con un conflicto de arrendamiento.',

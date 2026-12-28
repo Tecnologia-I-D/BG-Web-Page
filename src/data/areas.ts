@@ -9,7 +9,7 @@ export interface Area {
   intro: string;
   asuntos: string[];
   grabado: GrabadoId;
-  /** slug del socio que lleva el área; null mientras la firma no lo confirme. */
+  /** slug de quien lleva el área (ver equipo.ts); null mientras la firma no lo confirme. */
   lidera: string | null;
 }
 
@@ -79,7 +79,7 @@ export const AREAS: Area[] = [
       'Adjudicación de apoyos',
     ],
     grabado: 'arbol',
-    lidera: null,
+    lidera: 'faridy-jimenez',
   },
   {
     slug: 'laboral-y-seguridad-social',

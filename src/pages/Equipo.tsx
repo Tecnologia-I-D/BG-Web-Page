@@ -1,5 +1,5 @@
 import PageHeader from '../components/ui/PageHeader';
-import TeamCard from '../components/ui/TeamCard';
+import TeamCard, { claseDeTarjeta } from '../components/ui/TeamCard';
 import SectionHeading from '../components/ui/SectionHeading';
 import AreaCard from '../components/ui/AreaCard';
 import CTABanner from '../components/ui/CTABanner';
@@ -18,14 +18,20 @@ export default function Equipo() {
       <PageHeader
         kicker="Equipo"
         title="Quién lo atiende"
-        intro="Su caso lo llevan directamente los socios fundadores de la firma. Pase por cada tarjeta para ver su perfil."
+        intro="Su caso lo lleva directamente quien lidera el área. Pase por cada tarjeta para ver su perfil."
         grabado="columna"
       />
 
       <section className="relative bg-arena py-24">
-        <div ref={equipo.ref} className="mx-auto grid max-w-4xl gap-8 px-6 md:grid-cols-2">
+        <div ref={equipo.ref} className="mx-auto grid max-w-4xl gap-8 px-6 md:grid-cols-2 lg:max-w-6xl lg:grid-cols-3">
           {EQUIPO.map((abogado, index) => (
-            <TeamCard key={abogado.slug} abogado={abogado} visible={equipo.visible} delay={index * 120} />
+            <TeamCard
+              key={abogado.slug}
+              abogado={abogado}
+              visible={equipo.visible}
+              delay={index * 120}
+              className={claseDeTarjeta(index, EQUIPO.length)}
+            />
           ))}
         </div>
       </section>

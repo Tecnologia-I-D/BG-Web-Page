@@ -16,6 +16,19 @@ import { ARTICULOS, findArticulo } from './blog';
  */
 export const SITE = 'https://bonilla-gonzalez-web.pages.dev';
 export const MARCA = 'Bonilla González Abogados';
+/** La marca sin la palabra «Abogados», para los títulos en los que el nombre completo no cabe. */
+const MARCA_CORTA = 'Bonilla González';
+/** Largo del título que un buscador suele mostrar completo. */
+const MAX_TITULO = 60;
+
+/** Título con la marca al final. Si no cabe, la marca corta; si tampoco, el título solo. */
+export function conMarca(base: string): string {
+  for (const marca of [MARCA, MARCA_CORTA]) {
+    const completo = `${base} · ${marca}`;
+    if (completo.length <= MAX_TITULO) return completo;
+  }
+  return base;
+}
 
 /** Imagen de 1.200 x 630 (og:image y twitter:image). Se generan con scripts/og.py. */
 export interface ShareImage {
@@ -39,47 +52,47 @@ const IMAGEN_INICIO: ShareImage = {
 
 const FIJAS: Record<string, { title: string; description: string; image?: ShareImage }> = {
   '/situaciones': {
-    title: `Situaciones frecuentes: encuentre su caso · ${MARCA}`,
+    title: conMarca(`Situaciones frecuentes: encuentre su caso`),
     description:
-      'Una citación de la Fiscalía, un despido, un divorcio, una herencia, una deuda o una sanción del Estado: qué conviene hacer primero y qué área de la firma lo acompaña.',
+      'Una citación de la Fiscalía, un despido, un divorcio, una herencia, una deuda o una sanción del Estado: qué hacer primero y qué área de la firma lo acompaña.',
   },
   '/': {
-    title: `Abogados en Bogotá y Neiva · ${MARCA}`,
+    title: conMarca(`Abogados en Bogotá y Neiva`),
     description:
-      'Firma de abogados en Bogotá y Neiva. Seis áreas de práctica, membresías mensuales y atención directa de los socios en toda Colombia.',
+      'Firma de abogados en Bogotá y Neiva. Seis áreas de práctica, membresías mensuales y atención directa de quien lidera cada área, en toda Colombia.',
   },
   '/areas': {
-    title: `Áreas de práctica en Bogotá y Neiva · ${MARCA}`,
+    title: conMarca(`Áreas de práctica en Bogotá y Neiva`),
     description:
       'Penal, administrativo y contratación estatal, comercial, familia, laboral y seguridad social, y civil. Conozca en qué lo acompaña la firma.',
     image: { path: '/og/areas.jpg', alt: `Áreas de práctica de ${MARCA}.` },
   },
   '/membresias': {
-    title: `Asesoría jurídica por membresía mensual · ${MARCA}`,
+    title: conMarca(`Asesoría jurídica por membresía mensual`),
     description:
       'BG Corporativo, BG Familiar y BG Personal: membresías mensuales para consultar con un abogado antes de decidir.',
     image: { path: '/og/membresias.jpg', alt: `Membresías BG de ${MARCA}: consulte antes de decidir.` },
   },
   '/firma': {
-    title: `La firma · ${MARCA}`,
+    title: conMarca(`La firma`),
     description:
-      'Quiénes somos, cómo trabajamos y a quién atendemos. Presencia en Bogotá y Neiva y atención en toda Colombia.',
+      'Quiénes somos, cómo trabajamos y a quién atendemos. Firma de abogados con presencia en Bogotá y Neiva y atención en toda Colombia.',
   },
   '/equipo': {
-    title: `Abogados de la firma · ${MARCA}`,
-    description: 'Los socios que atienden su caso: formación, áreas a su cargo y cómo escribirles.',
+    title: conMarca(`Abogados de la firma`),
+    description: 'Conozca a los abogados de Bonilla González que atienden su caso: su formación, las áreas a su cargo y cómo escribirles directamente.',
   },
   '/blog': {
-    title: `Blog jurídico: derecho explicado sin rodeos · ${MARCA}`,
-    description: 'Artículos de la firma sobre las dudas más frecuentes en penal, laboral, familia, civil, comercial y administrativo: qué dice la ley y qué conviene hacer primero.',
+    title: conMarca(`Blog jurídico: derecho explicado sin rodeos`),
+    description: 'Artículos de la firma sobre las dudas más frecuentes en penal, laboral, familia, civil, comercial y administrativo: qué dice la ley y qué hacer primero.',
   },
   '/politica-de-datos': {
-    title: `Política de tratamiento de datos y cookies · ${MARCA}`,
+    title: conMarca(`Política de tratamiento de datos y cookies`),
     description: 'Qué datos trata la firma, para qué, con quién los comparte, qué cookies usa este sitio y cómo ejercer sus derechos (Ley 1581, GDPR y CCPA).',
   },
   '/contacto': {
-    title: `Cuéntenos su caso · ${MARCA}`,
-    description: 'Escríbanos por el formulario, por WhatsApp o por correo. Atención en Bogotá, Neiva y toda Colombia.',
+    title: conMarca(`Cuéntenos su caso`),
+    description: 'Escríbanos por el formulario, por WhatsApp o por correo y cuéntenos su caso. Abogados en Bogotá y Neiva, con atención en toda Colombia.',
   },
 };
 
@@ -95,7 +108,7 @@ export function routeSeo(pathname: string): SeoInput {
     if (area) {
       return {
         // Con la búsqueda y las ciudades por delante: así lo escribe quien busca un abogado.
-        title: `${seoDeArea(area.slug)?.busqueda ?? area.nombre} · ${MARCA}`,
+        title: conMarca(`${seoDeArea(area.slug)?.busqueda ?? area.nombre}`),
         description: seoDeArea(area.slug)?.descripcion ?? `${area.resumen} ${area.asuntos.slice(0, 3).join(', ')} y más. Bogotá, Neiva y toda Colombia.`,
         path,
         image: { path: `/og/area-${area.slug}.jpg`, alt: `${area.nombre}: ${area.resumen}` },
@@ -105,13 +118,13 @@ export function routeSeo(pathname: string): SeoInput {
   if (seccion === 'situaciones') {
     const situacion = findSituacion(slug);
     if (situacion) {
-      return { title: `${situacion.metaTitle} · ${MARCA}`, description: situacion.descripcion, path, image: IMAGEN_INICIO };
+      return { title: conMarca(`${situacion.metaTitle}`), description: situacion.descripcion, path, image: IMAGEN_INICIO };
     }
   }
   if (seccion === 'blog') {
     const articulo = findArticulo(slug);
     if (articulo) {
-      return { title: `${articulo.metaTitle} · ${MARCA}`, description: articulo.descripcion, path, image: IMAGEN_INICIO };
+      return { title: conMarca(`${articulo.metaTitle}`), description: articulo.descripcion, path, image: IMAGEN_INICIO };
     }
   }
   if (seccion === 'membresias') {
@@ -119,14 +132,14 @@ export function routeSeo(pathname: string): SeoInput {
     if (membresia) {
       return {
         title: `${membresia.nombre} · Membresías ${MARCA}`,
-        description: `${membresia.para}: ${membresia.precio} al mes. ${membresia.resumen}`,
+        description: `${membresia.para}: ${membresia.precio} al mes. ${membresia.resumen} Membresía jurídica en Bogotá y Neiva.`,
         path,
         image: { path: `/og/membresia-${membresia.slug}.jpg`, alt: `${membresia.nombre}: ${membresia.precio} al mes.` },
       };
     }
   }
   return {
-    title: `Página no encontrada · ${MARCA}`,
+    title: conMarca(`Página no encontrada`),
     description: 'La página que busca no existe o cambió de dirección.',
     path: '/404',
     noindex: true,

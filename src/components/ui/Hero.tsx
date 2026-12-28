@@ -34,7 +34,7 @@ export default function Hero() {
           <div>
             <p className="max-w-xl text-lg leading-relaxed text-papel/85">
               Asesoramos y representamos a personas, familias y empresas en seis áreas del derecho, con atención
-              directa de los socios.
+              directa de quien lidera cada área.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Boton to={CONTACTO_ROUTE.to}>{CONTACTO_ROUTE.label}</Boton>

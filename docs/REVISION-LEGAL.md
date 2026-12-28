@@ -84,3 +84,12 @@ Cada artículo es un borrador de Axenor. Conviene que un socio lo lea antes de a
 | 26 | 09 · Proceso ejecutivo | Títulos ejecutivos, embargos previos a la notificación, bienes inembargables y prescripción |
 | 27 | 10 · Estafa | Elementos del delito, querella en menor cuantía y su término, conciliación previa |
 
+## Equipo: Faridy Jiménez (28-dic-2026)
+
+| # | Qué | Qué confirmar |
+|---|---|---|
+| 28 | Perfil de Faridy Jiménez en el equipo y como líder del área de Familia | El texto es el que la firma publicó en su Instagram. Confirmar el nombre completo, el cargo («Líder del área de Familia») y los títulos |
+| 29 | Sus dos retratos | Son fotos reales, con el fondo suavizado. Ella debe aprobarlas antes de dejarlas publicadas |
+| 30 | Frases que decían que el caso lo llevan «los socios» | Ahora dicen «quien lidera el área» (portada, inicio, equipo y descripciones). Confirmar que así lo quiere decir la firma |
+| 31 | Retrato nuevo de Kevin Bonilla en la tarjeta del equipo | Es una de las fotos que él envió el 27-dic. Confirmar que es la que quiere |
+

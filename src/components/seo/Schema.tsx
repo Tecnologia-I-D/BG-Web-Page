@@ -117,7 +117,7 @@ export function SchemaFirma() {
             })),
             areaServed: COLOMBIA,
             knowsAbout: AREAS.map((area) => area.nombre),
-            founder: EQUIPO.map((abogado) => ({ '@type': 'Person', name: abogado.nombre })),
+            founder: EQUIPO.filter((abogado) => abogado.fundador).map((abogado) => ({ '@type': 'Person', name: abogado.nombre })),
             sameAs: [FIRMA.instagram, FIRMA.facebook, FIRMA.tiktok],
             contactPoint: [
               {
@@ -273,7 +273,7 @@ export function SchemaMembresia({ membresia }: { membresia: Membresia }) {
   );
 }
 
-/** Cada socio como Person, ligado a la firma. */
+/** Cada integrante del equipo como Person, ligado a la firma. */
 export function SchemaEquipo() {
   return (
     <JsonLd
